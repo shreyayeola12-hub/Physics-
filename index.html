@@ -1,0 +1,624 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#17104b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="./icons/icon-192.png" type="image/png">
+<title>Physics Universe | Class 12 Maharashtra Board + MHT-CET + JEE</title>
+<meta name="claude:search" content="A complete Class 12 Maharashtra HSC Physics learning dashboard with 16 chapters, detailed formula bank, formula identification, Board answer-writing, MHT-CET and JEE Main practice, revision notes, saved formulas and progress tracking.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f3f5ff;--card:#fff;--ink:#17163a;--mut:#5b5a7c}
+*{box-sizing:inherit}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0e0f24;--card:#1a1c3a;--ink:#eeeeff;--mut:#adaccc}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0e0f24;--card:#1a1c3a;--ink:#eeeeff;--mut:#adaccc}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,sans-serif}
+main,header{max-width:900px;margin:auto;padding:14px}nav{display:flex;flex-wrap:wrap;gap:6px}
+button,input,textarea{font:inherit;color:var(--ink);background:var(--card);border:2px solid hsl(var(--h,250) 70% 60%);border-radius:10px;padding:6px 12px}
+button{cursor:pointer}input,textarea{width:100%}input[type=range]{padding:0;border:0}
+.hero{--h:250;background:linear-gradient(120deg,hsl(var(--h) 75% 35%),hsl(calc(var(--h) + 60) 75% 35%));color:#fff;border-radius:20px;padding:20px}h1,h2,h3{line-height:1.25;margin:.4em 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:12px}
+.ch{text-align:left;border:0;border-top:8px solid hsl(var(--h) 75% 55%);background:linear-gradient(160deg,hsl(var(--h) 80% 55%/.2),var(--card))}
+.box{background:var(--card);border-left:6px solid hsl(var(--h,250) 75% 55%);border-radius:12px;padding:12px 16px;margin:12px 0;overflow-x:auto}
+.law{--h:210}.tip{--h:40}.warn{--h:0}.ok{--h:140}.f{font:600 1.1rem Georgia,serif}small{color:var(--mut)}progress{width:100%}canvas{width:100%;background:#0b0c1e;border-radius:12px}svg{max-width:100%;stroke:currentColor;fill:none}svg text{fill:currentColor;stroke:none;font-size:13px}
+
+:root{--line:color-mix(in srgb,var(--ink) 14%,transparent);--soft:color-mix(in srgb,var(--card) 88%,hsl(var(--h,250) 70% 60%) 12%)}
+body{letter-spacing:.01em}header{padding-top:18px}main{padding-bottom:48px}
+.hero{box-shadow:0 10px 28px #1112}.hero progress{accent-color:#fff}
+button{transition:transform .15s,filter .15s}button:active{transform:scale(.98)}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #f0a52b;outline-offset:2px}
+.ch{min-height:112px;border-radius:14px;padding:13px}.ch:hover{filter:brightness(1.06)}
+.box{border:1px solid var(--line);border-left:5px solid hsl(var(--h,250) 75% 55%);box-shadow:0 3px 12px #1111}
+.f{font-size:1.2rem;line-height:1.5;overflow-wrap:anywhere}.formula-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px;margin:10px 0;box-shadow:0 3px 10px #1111}
+.formula-card .formula{font:700 1.22rem/1.5 Georgia,serif;overflow-wrap:anywhere;color:hsl(var(--h,250) 75% 55%)}
+.pills{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.pill{border-radius:99px;padding:5px 10px;background:var(--soft);font-size:.83rem}
+.actions{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.muted{color:var(--mut)}.section-title{margin-top:25px;border-bottom:2px solid var(--line);padding-bottom:7px}
+details summary{cursor:pointer}label{display:inline-block;margin:5px 0}
+input[type=checkbox]{accent-color:#7856d8}
+table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+@media(max-width:520px){body{font-size:15px}.hero{padding:16px}main,header{padding:11px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ch{font-size:.9rem;padding:10px}.formula-card{padding:11px}}
+
+/* Book-style mathematical typesetting */
+.formula-card .formula,.f,.mathline{font-family:"Cambria Math",Cambria,"Times New Roman",serif;font-size:1.28rem;line-height:1.8;letter-spacing:.01em;white-space:normal;overflow-wrap:normal;text-align:center;padding:8px 4px;color:hsl(var(--h,250) 75% 55%)}
+.frac{display:inline-flex;vertical-align:middle;flex-direction:column;text-align:center;line-height:1.08;margin:0 .13em;min-width:1.15em;white-space:nowrap}
+.frac .num{display:block;padding:0 .16em .12em;border-bottom:1.5px solid currentColor}
+.frac .den{display:block;padding:.12em .16em 0}
+math.bookfrac{display:inline-block;vertical-align:middle;font-family:"Cambria Math",Cambria,"Times New Roman",serif;font-size:1.05em;margin:0 .08em}
+math.bookfrac mfrac{padding:0 .08em}
+.formula-card .formula sub{font-size:.68em;vertical-align:sub}
+.formula-card .formula sup{font-size:.68em;vertical-align:super}
+.formula-card .formula{overflow-x:auto;white-space:normal}
+.formula-card .formula{font-size:1.32rem}
+.formula-note{font: .88rem/1.55 system-ui,sans-serif;color:var(--mut);text-align:left}
+.formula-guide{background:linear-gradient(135deg,#eef2ff,#fff7ed);color:#25234a;border-radius:14px;padding:14px;margin:12px 0}
+@media(prefers-color-scheme:dark){.formula-guide{background:linear-gradient(135deg,#20264b,#382b36);color:#f2f0ff}}
+</style></head><body>
+<header><h2>🌌 Physics Universe</h2><nav id="nav"></nav></header><main id="app"></main>
+<script>
+const $=s=>document.querySelector(s);
+// Render ordinary formula text as readable, book-style mathematics.
+function escapeMath(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function typesetFormula(raw){
+ let x=escapeMath(raw.trim());
+ const frac=(n,d)=>`<math class="bookfrac" display="inline"><mfrac><mrow>${n}</mrow><mrow>${d}</mrow></mfrac></math>`;
+ // Textbook forms with compound numerator/denominator are handled explicitly.
+ const special=[
+  [/v_t=2r²\(ρ_s−ρ_f\)g\/\(9η\)/g,'v<sub>t</sub> = '+frac('2r²(ρ<sub>s</sub> − ρ<sub>f</sub>)g','9η')],
+  [/Q\/t=πr⁴ΔP\/\(8ηl\)/g,frac('Q','t')+' = '+frac('πr⁴ΔP','8ηl')],
+  [/h=2T cosθ\/\(rρg\)/g,'h = '+frac('2T cosθ','rρg')],
+  [/h=2T cosθ\/\(ρgr\)/g,'h = '+frac('2T cosθ','ρgr')],
+  [/λ=h\/√\(2meV\)/g,'λ = '+frac('h','√(2meV)')],
+  [/v_rms=√\(3RT\/M\)/g,'v<sub>rms</sub> = √('+frac('3RT','M')+')'],
+  [/c_rms=√\(3RT\/M\)/g,'c<sub>rms</sub> = √('+frac('3RT','M')+')'],
+  [/c_avg=√\(8RT\/πM\)/g,'c<sub>avg</sub> = √('+frac('8RT','πM')+')'],
+  [/c_mp=√\(2RT\/M\)/g,'c<sub>mp</sub> = √('+frac('2RT','M')+')'],
+  [/v=√\(T\/μ\)/g,'v = √('+frac('T','μ')+')'],
+  [/f=\(1\/2L\)√\(T\/μ\)/g,frac('1','2L')+' √('+frac('T','μ')+')'],
+  [/r_n=a₀n²\/Z/g,'r<sub>n</sub> = '+frac('a₀n²','Z')],
+  [/1\/λ=RZ²\(1\/n₁²−1\/n₂²\)/g,frac('1','λ')+' = RZ²('+frac('1','n₁²')+' − '+frac('1','n₂²')+')'],
+  [/η_C=1−T_C\/T_H/g,'η<sub>C</sub> = 1 − '+frac('T<sub>C</sub>','T<sub>H</sub>')],
+  [/f₀=1\/\(2π√LC\)/g,'f<sub>0</sub> = '+frac('1','2π√LC')],
+  [/X_C=1\/\(ωC\)=1\/\(2πfC\)/g,'X<sub>C</sub> = '+frac('1','ωC')+' = '+frac('1','2πfC')],
+  [/Cₚ−Cᵥ=R/g,'C<sub>p</sub> − C<sub>v</sub> = R'],
+  [/P\/Q=R\/S/g,frac('P','Q')+' = '+frac('R','S')],
+  [/W=nRT ln\(V₂\/V₁\)/g,'W = nRT ln('+frac('V₂','V₁')+')'],
+  [/U=½CV²=Q²\/\(2C\)=½QV/g,'U = ½CV² = '+frac('Q²','2C')+' = ½QV'],
+  [/K_max=eV₀=hf−φ/g,'K<sub>max</sub> = eV<sub>0</sub> = hf − φ'],
+  [/F=q\(E\+v×B\)/g,'F = q(E + v × B)']
+ ];
+ for(const [re,html] of special){if(re.test(raw))return html}
+ // First typeset fractions inside parentheses and square-root groups, e.g. √(3RT/M).
+ x=x.replace(/\(([^()]+)\/([^()]+)\)/g,(_,n,d)=>'('+frac(n,d)+')');
+ // Remaining simple fractions are built as true stacked fractions.
+ const atom='(?:\\([^()]*\\)|√\\([^()]*\\)|√[A-Za-z0-9π]+|[A-Za-zΑ-ω][A-Za-z0-9_₀-₉₊₋⁺⁻]*|[0-9]+(?:\\.[0-9]+)?|π)';
+ const re=new RegExp('('+atom+')\\/('+atom+')','g');
+ let prev;do{prev=x;x=x.replace(re,(_,n,d)=>frac(n,d))}while(prev!==x);
+ return x.replace(/_([A-Za-z0-9]+)/g,'<sub>$1</sub>');
+}
+function typesetAll(root=document){root.querySelectorAll('.formula,.f').forEach(el=>{if(el.dataset.typeset==='1')return;const raw=el.textContent;if(raw&&raw.includes('/')){el.innerHTML=typesetFormula(raw);el.dataset.typeset='1'}else{el.innerHTML=escapeMath(raw).replace(/_([A-Za-z0-9]+)/g,'<sub>$1</sub>');el.dataset.typeset='1'}})}
+const formulaObserver=new MutationObserver(records=>{for(const r of records)for(const n of r.addedNodes)if(n.nodeType===1){if(n.matches?.('.formula,.f'))typesetAll(n.parentNode||document);else typesetAll(n)}});
+window.addEventListener('DOMContentLoaded',()=>{const app=document.getElementById('app');if(app){typesetAll(app);formulaObserver.observe(app,{childList:true,subtree:true})}});
+
+let S={done:{},marks:{},notes:'',score:null,wrong:[],recent:[],theme:''};
+try{Object.assign(S,JSON.parse(localStorage.getItem('pu1'))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem('pu1',JSON.stringify(S))}catch(e){}};
+// name | icon | hue | topics | formulas (formula ~ meaning, units and condition)
+const C=`Rotational Dynamics|🎡|265|Circular motion;Banking;Vertical circle;Moment of inertia;Rolling|v=√(rg tanθ) ~ safe speed (m/s) on a banked road, no friction needed; θ banking angle;I=Σmr² ~ moment of inertia (kg m²) about a chosen axis;τ=Iα ~ torque (N m), rigid body, fixed axis; α angular acceleration (rad/s²)
+Mechanical Properties of Fluids|💧|195|Pressure;Surface tension;Capillarity;Viscosity;Bernoulli|P=P₀+ρgh ~ pressure (Pa) at depth h, static fluid, constant density ρ;h=2T cosθ/(rρg) ~ capillary rise height (m), narrow tube; T surface tension (N/m);P+½ρv²+ρgh=constant ~ Bernoulli: steady, incompressible, non-viscous, along a streamline
+Kinetic Theory of Gases and Radiation|🔥|15|Ideal gas;rms speed;Degrees of freedom;Blackbody radiation|v_rms=√(3RT/M) ~ rms speed (m/s); T in K, M in kg/mol;λ_max T=b ~ Wien law: peak wavelength (m), b=2.898×10⁻³ m K;P=eσAT⁴ ~ radiated power (W); e emissivity, σ=5.67×10⁻⁸ SI
+Thermodynamics|♨️|340|Zeroth and first law;Processes;Heat engines;Second law|ΔU=Q−W ~ first law (J); W is work done by the system;W=nRT ln(V₂/V₁) ~ work (J), reversible isothermal ideal gas;η=1−T_C/T_H ~ Carnot efficiency, temperatures in K
+Oscillations|🕰️|290|SHM;Energy;Simple pendulum;Damping|x=A sin(ωt+φ) ~ displacement (m) in SHM;T=2π√(m/k) ~ time period (s), ideal spring;T=2π√(L/g) ~ time period (s), pendulum, small amplitude
+Superposition of Waves|🎵|170|Progressive waves;Stationary waves;Pipes and strings;Beats|v=fλ ~ wave speed (m/s), frequency f (Hz), wavelength λ (m);f=(1/2L)√(T/m) ~ fundamental frequency of string; T tension (N), m mass per length;f_beat=|f₁−f₂| ~ beat frequency (Hz), nearly equal frequencies
+Wave Optics|🌈|310|Huygens principle;Interference;Diffraction;Polarisation|β=λD/d ~ fringe width (m), Young’s double slit, D much larger than d;a sinθ=nλ ~ single slit minima, a slit width;I=I₀cos²θ ~ Malus law intensity, polarised light
+Electrostatics|⚡|45|Gauss law;Potential;Dipole;Capacitors|E=σ/ε₀ ~ field (N/C) just outside a charged conductor;V=q/(4πε₀r) ~ potential (V) of a point charge;C=kε₀A/d ~ capacitance (F), parallel plate, dielectric constant k
+Current Electricity|🔋|120|Kirchhoff laws;Wheatstone bridge;Potentiometer;Galvanometer|ΣI=0 ~ junction rule: conservation of charge;P/Q=R/S ~ balanced Wheatstone bridge resistance ratio;S=I_g G/(I−I_g) ~ shunt resistance (Ω) to make an ammeter
+Magnetic Fields due to Electric Current|🧲|220|Lorentz force;Cyclotron;Biot–Savart law;Ampere law|F=qvB sinθ ~ magnetic force (N) on a moving charge;B=μ₀I/(2πr) ~ magnetic field (T), long straight wire;r=mv/(qB) ~ path radius (m), velocity perpendicular to B
+Magnetic Materials|🪨|25|Torque on a dipole;Magnetisation;Dia, para, ferro;Hysteresis|τ=mB sinθ ~ torque (N m) on magnetic dipole m;M=m_net/V ~ magnetisation (A/m);μ_r=1+χ ~ relative permeability from susceptibility χ
+Electromagnetic Induction|🌀|185|Faraday law;Lenz law;Motional emf;Inductance|e=−N dΦ/dt ~ induced emf (V), N turns, flux Φ (Wb);e=Blv ~ motional emf (V); B, l, v mutually perpendicular;U=½LI² ~ energy (J) stored in inductor
+AC Circuits|〰️|330|rms values;Reactance;LCR;Resonance|I_rms=I₀/√2 ~ rms current (A), sinusoidal;Z=√(R²+(X_L−X_C)²) ~ impedance (Ω), series LCR;f=1/(2π√(LC)) ~ resonant frequency (Hz)
+Dual Nature of Radiation and Matter|✨|55|Photoelectric effect;Photons;de Broglie waves;Davisson–Germer|hf=φ+K_max ~ Einstein photoelectric equation; energy (J), φ work function;eV₀=K_max ~ stopping potential V₀ (V);λ=h/p ~ de Broglie wavelength (m), momentum p
+Structure of Atoms and Nuclei|⚛️|0|Bohr model;Spectra;Binding energy;Radioactivity|E_n=−13.6/n² eV ~ energy level of hydrogen;r_n=0.529n² Å ~ orbit radius of hydrogen;N=N₀e^(−λt) ~ nuclei left in radioactive decay; T½=0.693/λ
+Semiconductor Devices|💻|150|p-n junction;Rectifiers;Special diodes;Transistor;Logic gates|I_E=I_B+I_C ~ transistor currents (A);α=I_C/I_E ~ current gain, common base;β=α/(1−α) ~ current gain, common emitter`.split('\n').map(l=>{const p=l.split('|');const n=p.shift(),i=p.shift(),h=p.shift(),t=p.shift(),f=p.join('|');return{n,i,h,t:t.split(';'),f:f.split(';').map(x=>{const k=x.indexOf(' ~ ');return k<0?[x,'']: [x.slice(0,k),x.slice(k+3)]})}});
+// Expanded formula library. Every entry includes: formula, purpose, SI unit, condition and question clues.
+const EXTRA = {
+0:[
+['ω=Δθ/Δt','Average angular velocity','rad s⁻¹','Angular displacement over a time interval','angular speed; angular displacement; revolutions per second'],
+['α=Δω/Δt','Angular acceleration','rad s⁻²','Angular acceleration is uniform for constant-α equations','angular acceleration; change in angular velocity'],
+['v=rω','Linear speed','m s⁻¹','Point at distance r from the axis','tangential speed; angular speed and radius'],
+['aₜ=rα','Tangential acceleration','m s⁻²','Rigid body rotating about a fixed axis','tangential acceleration'],
+['a_c=v²/r=ω²r','Centripetal acceleration','m s⁻²','Circular path','towards centre; centripetal acceleration'],
+['τ=rF sinθ=Iα','Torque and rotational equation','N m','Fixed axis; net torque about the axis','turning effect; angular acceleration; torque'],
+['L=Iω','Angular momentum','kg m² s⁻¹','Rigid body about a fixed principal axis','angular momentum; spinning body'],
+['K_rot=½Iω²','Rotational kinetic energy','J','Rigid body rotation','rotational energy; spinning'],
+['I=MK²','Radius of gyration','kg m²','K is measured from the chosen axis','radius of gyration; equivalent distance'],
+['I_parallel=I_CM+Md²','Parallel axis theorem','kg m²','Parallel axes; one through centre of mass','parallel axis; tangent axis; shifted axis'],
+['I_z=I_x+I_y','Perpendicular axis theorem','kg m²','Plane lamina only; mutually perpendicular axes','perpendicular axes; lamina'],
+['v=ωR','Rolling without slipping','m s⁻¹','Pure rolling','rolling; no slipping'],
+['K_total=½Mv²+½I_CMω²','Total kinetic energy of rolling body','J','Pure rolling; translation plus rotation','rolling down; total kinetic energy']
+],
+1:[
+['P=F/A','Pressure','Pa','Uniform force normal to area','pressure; force per unit area'],
+['P=P₀+ρgh','Pressure at depth','Pa','Static fluid; depth h below free surface','depth; submerged; pressure difference'],
+['F_B=ρ_fluid V_displaced g','Buoyant force','N','Archimedes principle','upthrust; floating; displaced fluid'],
+['T=F/L','Surface tension','N m⁻¹','Force perpendicular to a line on liquid surface','surface tension; force per unit length'],
+['ΔP=2T/r','Excess pressure in a liquid drop','Pa','Single liquid surface; spherical drop','drop; excess pressure; surface tension'],
+['ΔP=4T/r','Excess pressure in a soap bubble','Pa','Two liquid surfaces; thin soap film','soap bubble; excess pressure'],
+['h=2T cosθ/(ρgr)','Capillary rise or fall','m','Circular capillary tube; contact angle θ','capillary; rise; narrow tube'],
+['F=6πηrv','Stokes viscous force','N','Small sphere; laminar flow; low Reynolds number','viscous drag; terminal velocity sphere'],
+['v_t=2r²(ρ_s−ρ_f)g/(9η)','Terminal speed of a small sphere','m s⁻¹','Stokes law conditions; sphere falling in viscous fluid','terminal velocity; viscous liquid'],
+['Q/t=πr⁴ΔP/(8ηl)','Poiseuille volume flow rate','m³ s⁻¹','Steady laminar flow through a cylindrical tube','volume flow; radius of tube; viscosity'],
+['A₁v₁=A₂v₂','Equation of continuity','m³ s⁻¹','Steady incompressible flow','pipe narrows; area and speed'],
+['P+½ρv²+ρgh=constant','Bernoulli equation','Pa','Steady, incompressible, non-viscous flow along streamline','fluid speed; pressure difference; height difference']
+],
+2:[
+['PV=nRT','Ideal gas equation','Pa m³','Ideal gas; T in kelvin','moles; pressure; volume; temperature'],
+['P=⅓ρc_rms²','Kinetic theory pressure equation','Pa','Ideal gas; ρ is gas density','rms speed; molecular speed; pressure'],
+['c_rms=√(3RT/M)','RMS speed','m s⁻¹','Molar mass in kg mol⁻¹; T in K','rms speed; temperature; molar mass'],
+['c_avg=√(8RT/πM)','Average molecular speed','m s⁻¹','Ideal gas','average speed of molecules'],
+['c_mp=√(2RT/M)','Most probable speed','m s⁻¹','Ideal gas','most probable speed'],
+['U=(f/2)nRT','Internal energy of ideal gas','J','f degrees of freedom; ideal gas','degrees of freedom; internal energy'],
+['λ_max T=2.898×10⁻³','Wien displacement law','m K','Blackbody radiation; λ in m, T in K','peak wavelength; maximum intensity'],
+['P=eσAT⁴','Stefan–Boltzmann law','W','Total power radiated by a surface','radiated power; emissivity; temperature'],
+['P_net=eσA(T⁴−T₀⁴)','Net radiated power','W','Surroundings at uniform temperature T₀','net radiation; surroundings temperature'],
+['E=mc²','Mass-energy equivalence','J','Mass converted to energy','mass defect; energy equivalent']
+],
+3:[
+['Q=ΔU+W','First law of thermodynamics','J','W is work done by the system','heat supplied; internal energy; work done by gas'],
+['W=∫P dV','Work done by a gas','J','Quasi-static process','P-V graph; work done; area under curve'],
+['W=P(V₂−V₁)','Isobaric work','J','Constant pressure','constant pressure; volume change'],
+['W=0','Isochoric work','J','Constant volume','constant volume; rigid container'],
+['ΔU=nCᵥΔT','Change in internal energy','J','Ideal gas; molar heat capacity at constant volume','temperature change; internal energy'],
+['Q=nCᵥΔT','Heat in isochoric process','J','Constant volume','constant volume; heat supplied'],
+['Q=nCₚΔT','Heat in isobaric process','J','Constant pressure','constant pressure; heat supplied'],
+['Cₚ−Cᵥ=R','Mayer relation','J mol⁻¹ K⁻¹','Ideal gas; molar heat capacities','specific heat; Cp; Cv'],
+['γ=Cₚ/Cᵥ','Adiabatic index','dimensionless','Ideal gas','adiabatic index; ratio of heat capacities'],
+['PV^γ=constant','Adiabatic relation','—','Reversible adiabatic ideal-gas process','adiabatic compression; expansion'],
+['W=nRT ln(V₂/V₁)','Isothermal work','J','Reversible isothermal ideal-gas process','constant temperature; logarithmic work'],
+['η=W_out/Q_H=1−Q_C/Q_H','Heat-engine efficiency','dimensionless','Cyclic heat engine','efficiency; heat absorbed and rejected'],
+['η_C=1−T_C/T_H','Carnot efficiency','dimensionless','Reversible engine; temperatures in kelvin','Carnot; maximum efficiency']
+],
+4:[
+['a=−ω²x','Acceleration in SHM','m s⁻²','Displacement from mean position','SHM acceleration; restoring acceleration'],
+['x=A sin(ωt+φ)','Displacement in SHM','m','Sinusoidal SHM','displacement at time; phase'],
+['v=±ω√(A²−x²)','Velocity in SHM','m s⁻¹','Ideal SHM; x measured from mean position','speed at displacement; amplitude'],
+['v_max=ωA','Maximum speed in SHM','m s⁻¹','At mean position','maximum speed; amplitude and frequency'],
+['a_max=ω²A','Maximum acceleration','m s⁻²','At extreme position','maximum acceleration'],
+['T=2π/ω=1/f','Time period and frequency','s','Periodic motion','time period; frequency'],
+['T=2π√(m/k)','Spring-mass time period','s','Ideal spring; massless spring','spring; attached mass; stiffness'],
+['T=2π√(l/g)','Simple pendulum time period','s','Small angular oscillations','simple pendulum; small amplitude'],
+['E=½kA²=½mω²A²','Total energy in SHM','J','Ideal undamped SHM','total energy; amplitude; spring oscillator'],
+['U=½mω²x²','Potential energy in SHM','J','Ideal SHM; x from mean position','potential energy at displacement'],
+['K=½mω²(A²−x²)','Kinetic energy in SHM','J','Ideal SHM','kinetic energy at displacement']
+],
+5:[
+['v=fλ','Wave speed','m s⁻¹','Progressive wave','frequency; wavelength; wave speed'],
+['y=A sin(ωt−kx)','Progressive wave equation','m','Wave travelling in +x direction','wave equation; phase; displacement'],
+['k=2π/λ','Wave number','rad m⁻¹','Wavelength λ','wave number'],
+['ω=2πf','Angular frequency','rad s⁻¹','Frequency f','angular frequency'],
+['v=√(T/μ)','Speed on stretched string','m s⁻¹','Ideal flexible string; μ mass per unit length','string tension; linear density'],
+['f_n=nv/(2L)','Harmonics in a string / open pipe','Hz','Both ends same boundary type; n=1,2,3…','harmonic; string; open pipe'],
+['f_n=(2n−1)v/(4L)','Harmonics in a closed pipe','Hz','One end closed; n=1,2,3…','closed organ pipe; odd harmonics'],
+['f_beat=|f₁−f₂|','Beat frequency','Hz','Two close frequencies superpose','beats; waxing and waning sound'],
+['y=2a cos(Δφ/2) sin(ωt+...)','Resultant amplitude for equal amplitudes','m','Two coherent waves of equal amplitude','superposition; phase difference']
+],
+6:[
+['β=λD/d','Fringe width in YDSE','m','Coherent sources; D≫d; small angles','fringe width; slit separation; screen distance'],
+['Δx=d sinθ','Path difference','m','Double-slit geometry','path difference; bright or dark fringe'],
+['Δx=nλ','Bright fringe condition','m','Constructive interference','bright fringe; maximum intensity'],
+['Δx=(n+½)λ','Dark fringe condition','m','Destructive interference','dark fringe; minimum intensity'],
+['a sinθ=nλ','Single-slit diffraction minima','m','Single slit; n=1,2,3…','diffraction minima; slit width'],
+['I=I₀ cos²θ','Malus law','W m⁻²','Plane-polarised light through analyser; θ between axes','analyser; polariser; intensity'],
+['μ=sin i/sin r','Refractive index by Snell law','dimensionless','Light passes between two media','refractive index; angle of incidence'],
+['θ≈λ/a','Diffraction angular scale','rad','Single slit; small-angle estimate','angular width; diffraction']
+],
+7:[
+['F=k|q₁q₂|/r²','Coulomb force magnitude','N','Point charges in vacuum; k=1/(4πε₀)','force between charges; separation'],
+['E=F/q₀','Electric field definition','N C⁻¹','Positive test charge q₀','electric field; force per unit charge'],
+['E=kq/r²','Field of point charge','N C⁻¹','Point charge; radial field magnitude','field due to point charge'],
+['V=kq/r','Potential of point charge','V','Zero potential at infinity','electric potential; point charge'],
+['U=kq₁q₂/r','Potential energy of two point charges','J','Pair of point charges','potential energy; work to assemble charges'],
+['Φ_E=∮E·dA=q_enclosed/ε₀','Gauss law','N m² C⁻¹','Closed Gaussian surface','flux; enclosed charge; spherical symmetry'],
+['E=λ/(2πε₀r)','Field of infinite line charge','N C⁻¹','Very long uniformly charged line','linear charge density; infinite wire'],
+['E=σ/(2ε₀)','Field of infinite non-conducting sheet','N C⁻¹','Uniform infinite plane sheet','surface charge density; sheet'],
+['C=Q/V','Capacitance','F','Conductor or capacitor','charge; potential difference; capacitance'],
+['C=ε₀A/d','Parallel-plate capacitance','F','Vacuum/air; plate separation small vs dimensions','parallel plate; area and separation'],
+['C=κε₀A/d','Capacitance with dielectric','F','Dielectric completely fills gap','dielectric slab; relative permittivity'],
+['U=½CV²=Q²/(2C)=½QV','Energy stored in capacitor','J','Ideal capacitor','energy stored; charge and voltage'],
+['C_series⁻¹=Σ(1/Cᵢ)','Series capacitors','F','Capacitors connected in series','equivalent capacitance; series'],
+['C_parallel=ΣCᵢ','Parallel capacitors','F','Capacitors connected in parallel','equivalent capacitance; parallel']
+],
+8:[
+['V=IR','Ohm law','V','Ohmic conductor; constant physical conditions','potential difference; current; resistance'],
+['R=ρl/A','Resistance of uniform wire','Ω','Uniform wire; constant temperature','wire length; area; resistivity'],
+['R_series=ΣRᵢ','Series resistance','Ω','Resistors in series','equivalent resistance; series'],
+['1/R_parallel=Σ(1/Rᵢ)','Parallel resistance','Ω','Resistors in parallel','equivalent resistance; parallel'],
+['P=VI=I²R=V²/R','Electric power','W','Electrical energy transfer rate','power; heat per second; voltage current'],
+['H=I²Rt','Joule heating','J','Constant current and resistance','heat produced; current time resistance'],
+['ΣI=0','Kirchhoff junction rule','A','Algebraic sum of currents at a junction','junction; current entering and leaving'],
+['ΣΔV=0','Kirchhoff loop rule','V','Closed circuit loop','closed loop; emf; potential drops'],
+['R=R₀(1+αΔT)','Temperature dependence of resistance','Ω','Small temperature range; α temperature coefficient','resistance at temperature; temperature coefficient'],
+['P/Q=R/S','Wheatstone bridge balance','dimensionless','Bridge balanced; galvanometer current zero','balanced bridge; unknown resistance'],
+['S=I_gG/(I−I_g)','Galvanometer shunt resistance','Ω','Convert galvanometer to ammeter','shunt; ammeter conversion; galvanometer'],
+['R_series=(n−1)G','Galvanometer series resistance for voltmeter','Ω','Convert galvanometer to voltmeter; n=V/Vg is the multiplying factor','voltmeter conversion; high resistance; galvanometer range'],
+['V=E−Ir','Terminal voltage of discharging cell','V','Cell supplying current; internal resistance r','terminal potential difference; internal resistance'],
+['E=V+Ir','EMF of a cell supplying current','V','Cell discharging','emf; terminal voltage; lost volts']
+],
+9:[
+['F=q(E+v×B)','Lorentz force','N','Charge q moving with velocity v in E and B','charged particle; electric and magnetic fields'],
+['F=|q|vB sinθ','Magnetic force on moving charge','N','Uniform B; θ angle between v and B','magnetic force; moving charge'],
+['r=mv/(|q|B)','Radius of circular path','m','v perpendicular to uniform B','circular path; charged particle; magnetic field'],
+['T=2πm/(|q|B)','Cyclotron period','s','Non-relativistic charged particle; uniform B','time period; cyclotron'],
+['B=μ₀I/(2πr)','Field near long straight wire','T','Long straight conductor','long wire; distance from wire'],
+['B=μ₀NI/(2R)','Field at centre of N-turn circular coil','T','Circular coil radius R','centre of circular coil; N turns'],
+['B=μ₀nI','Field inside long solenoid','T','Long solenoid; n turns per unit length','inside solenoid; turns per metre'],
+['B=μ₀I/(2πr)','Field inside toroid','T','Ideal toroid; r within windings','toroid; magnetic field'],
+['F=BIl sinθ','Force on current-carrying conductor','N','Straight conductor in uniform magnetic field','wire in magnetic field; current length'],
+['τ=NIAB sinθ','Torque on current loop','N m','N-turn planar coil in uniform B','torque on coil; magnetic dipole']
+],
+10:[
+['τ=mB sinθ','Torque on magnetic dipole','N m','Dipole moment m in uniform field B','magnetic dipole; torque'],
+['U=−mB cosθ','Potential energy of magnetic dipole','J','Dipole in uniform magnetic field','orientation; potential energy'],
+['M=m_net/V','Magnetisation','A m⁻¹','Magnetic moment per unit volume','magnetisation; magnetic moment and volume'],
+['B=μ₀(H+M)','Relation between B, H and M','T','Linear isotropic medium definition','magnetic field intensity; magnetisation'],
+['M=χH','Magnetic susceptibility relation','A m⁻¹','Linear magnetic material','susceptibility; magnetisation'],
+['μᵣ=1+χ','Relative permeability','dimensionless','Linear isotropic material in SI','relative permeability; susceptibility'],
+['B=μ₀μᵣH','Field in linear magnetic medium','T','Linear isotropic medium','permeability; magnetic field intensity']
+],
+11:[
+['Φ_B=BA cosθ','Magnetic flux','Wb','Uniform B through flat area; θ between B and area normal','magnetic flux; coil orientation'],
+['ε=−N dΦ_B/dt','Faraday-Lenz law','V','N-turn coil; negative sign gives Lenz direction','induced emf; changing magnetic flux'],
+['|ε|=N|ΔΦ|/Δt','Average induced emf','V','Finite time interval','average induced emf; flux change'],
+['ε=Blv','Motional emf','V','Rod, B, velocity mutually perpendicular','moving rod; motional emf'],
+['ε=−L dI/dt','Self-induced emf','V','Inductance L constant','self induction; changing current'],
+['L=NΦ/I','Self-inductance definition','H','Flux linkage NΦ proportional to current','inductance; flux linkage'],
+['U=½LI²','Energy stored in an inductor','J','Ideal inductor carrying current I','energy stored; inductor; current'],
+['M=N₂Φ₂₁/I₁','Mutual inductance definition','H','Flux linkage in secondary due to primary current','mutual induction; two coils']
+],
+12:[
+['I_rms=I₀/√2','RMS current','A','Sinusoidal alternating current','rms current; peak current'],
+['V_rms=V₀/√2','RMS voltage','V','Sinusoidal alternating voltage','rms voltage; peak voltage'],
+['X_L=ωL=2πfL','Inductive reactance','Ω','Ideal inductor in AC circuit','inductor; frequency; reactance'],
+['X_C=1/(ωC)=1/(2πfC)','Capacitive reactance','Ω','Ideal capacitor in AC circuit','capacitor; frequency; reactance'],
+['Z=√(R²+(X_L−X_C)²)','Series LCR impedance','Ω','Series RLC circuit','impedance; resistance; reactance'],
+['I_rms=V_rms/Z','AC current in series LCR','A','Series LCR circuit','rms current; impedance'],
+['tanφ=(X_L−X_C)/R','Phase angle','dimensionless','Series LCR circuit','phase difference; power factor angle'],
+['cosφ=R/Z','Power factor','dimensionless','Series LCR circuit','power factor; average power'],
+['P_avg=V_rms I_rms cosφ','Average AC power','W','Sinusoidal AC; passive load','average power; power factor'],
+['ω₀=1/√(LC)','Resonant angular frequency','rad s⁻¹','Series LCR resonance','resonance; angular frequency'],
+['f₀=1/(2π√LC)','Resonant frequency','Hz','Series LCR circuit','resonant frequency; L and C'],
+['Z=R at resonance','Impedance at resonance','Ω','Series LCR; X_L=X_C','resonance; minimum impedance'],
+['V_s/V_p=N_s/N_p','Ideal transformer voltage ratio','dimensionless','Ideal transformer; sinusoidal AC','transformer; turns ratio; voltage'],
+['V_pI_p=V_sI_s','Ideal transformer power relation','W','Ideal transformer; no losses','transformer; current ratio; power']
+],
+13:[
+['E=hf=hc/λ','Photon energy','J','Photon; h Planck constant','photon energy; frequency; wavelength'],
+['p=h/λ=E/c','Photon momentum','kg m s⁻¹','Photon in vacuum','photon momentum; wavelength'],
+['hf=φ+K_max','Einstein photoelectric equation','J','One photon ejects one electron; φ work function','photoelectric effect; maximum kinetic energy'],
+['K_max=eV₀','Stopping potential relation','J','Photoelectric stopping potential magnitude','stopping potential; maximum kinetic energy'],
+['f₀=φ/h','Threshold frequency','Hz','Minimum frequency for photoemission','threshold frequency; work function'],
+['λ=h/p','de Broglie wavelength','m','Matter wave; non-relativistic or general momentum p','matter wave; particle wavelength'],
+['λ=h/√(2meV)','Electron wavelength accelerated through V','m','Electron starts approximately from rest; non-relativistic','electron accelerated by potential difference'],
+['K_max=½mv_max²','Maximum photoelectron kinetic energy','J','Non-relativistic photoelectron','maximum speed; kinetic energy']
+],
+14:[
+['r_n=a₀n²/Z','Bohr orbit radius','m','Hydrogen-like atom; a₀=0.529 Å','orbit radius; principal quantum number'],
+['E_n=−13.6Z²/n²','Bohr energy level','eV','Hydrogen-like atom','energy level; hydrogen-like ion'],
+['1/λ=RZ²(1/n₁²−1/n₂²)','Rydberg spectral formula','m⁻¹','Emission; n₂>n₁','wavelength; spectral line; transition'],
+['ΔE=hf=hc/λ','Photon emitted or absorbed','J','Atomic transition; energy difference magnitude','transition; photon emitted; wavelength'],
+['N=N₀e^(−λt)','Radioactive decay law','nuclei','Random decay; λ decay constant','remaining nuclei; elapsed time'],
+['A=λN','Activity','Bq','Number of decays per second','activity; disintegration rate'],
+['T₁/₂=0.693/λ','Half-life','s','Radioactive decay','half-life; decay constant'],
+['τ=1/λ','Mean life','s','Radioactive decay','mean life; decay constant'],
+['Δm=Zm_p+(A−Z)m_n−M_nucleus','Mass defect','kg or u','Nuclear masses in consistent units','mass defect; binding energy'],
+['BE=Δmc²','Nuclear binding energy','J','Mass defect converted to energy','binding energy; mass defect'],
+['BE per nucleon=BE/A','Binding energy per nucleon','J or MeV','Nucleus with mass number A','binding energy per nucleon; stability']
+],
+15:[
+['I_E=I_B+I_C','Transistor current relation','A','NPN/PNP transistor current magnitudes','emitter current; base current; collector current'],
+['α=I_C/I_E','Common-base current gain','dimensionless','DC current gain','common base; alpha'],
+['β=I_C/I_B','Common-emitter current gain','dimensionless','DC current gain','common emitter; beta'],
+['β=α/(1−α)','Relation between current gains','dimensionless','Same transistor operating point','convert alpha to beta'],
+['α=β/(1+β)','Relation between current gains','dimensionless','Same transistor operating point','convert beta to alpha'],
+['PIV=2V_m','Peak inverse voltage of full-wave centre-tap rectifier','V','Ideal centre-tapped full-wave rectifier','PIV; centre tap; rectifier'],
+['V_dc=2V_m/π','Average output of ideal full-wave rectifier','V','Ideal full-wave rectified sine wave','average DC output; full-wave rectifier'],
+['V_dc=V_m/π','Average output of ideal half-wave rectifier','V','Ideal half-wave rectified sine wave','average DC output; half-wave rectifier']
+]
+};
+
+const SYMBOLS = [
+ 'm: mass (kg); r,R: radius or distance (m); I: moment of inertia (kg m²); ω: angular velocity (rad s⁻¹); α: angular acceleration (rad s⁻²); τ: torque (N m); L: angular momentum (kg m² s⁻¹); K: radius of gyration (m); g: acceleration due to gravity (m s⁻²); θ: angle (rad or ° as stated).',
+ 'P: pressure (Pa); F: force (N); A: area (m²); ρ: density (kg m⁻³); h: depth/height (m); T: surface tension (N m⁻¹); η: viscosity (Pa s); v: speed (m s⁻¹); r: radius (m); l: tube length (m).',
+ 'P: pressure (Pa); V: volume (m³); n: amount (mol); R: gas constant (J mol⁻¹ K⁻¹); T: absolute temperature (K); M: molar mass (kg mol⁻¹); f: degrees of freedom; σ: Stefan constant (W m⁻² K⁻⁴); e: emissivity; λ: wavelength (m).',
+ 'Q: heat (J); ΔU: change in internal energy (J); W: work (J); P: pressure (Pa); V: volume (m³); n: amount (mol); R: gas constant; T: temperature (K); Cₚ,Cᵥ: molar heat capacities (J mol⁻¹ K⁻¹); γ: adiabatic index; η: efficiency.',
+ 'x: displacement (m); A: amplitude (m); ω: angular frequency (rad s⁻¹); φ: phase (rad); T: time period (s); f: frequency (Hz); m: mass (kg); k: spring constant (N m⁻¹); l: pendulum length (m); g: gravity (m s⁻²).',
+ 'v: wave speed (m s⁻¹); f: frequency (Hz); λ: wavelength (m); T: string tension (N); μ: mass per unit length (kg m⁻¹); L: length (m); k: wave number (rad m⁻¹); ω: angular frequency (rad s⁻¹).',
+ 'β: fringe width (m); λ: wavelength (m); D: screen distance (m); d: slit separation (m); a: slit width (m); θ: angle; I: intensity (W m⁻²); I₀: maximum/reference intensity.',
+ 'q: charge (C); E: electric field (N C⁻¹); V: potential (V); r: separation (m); ε₀: vacuum permittivity (F m⁻¹); C: capacitance (F); Q: charge (C); A: plate area (m²); d: plate separation (m); κ: dielectric constant.',
+ 'V: potential difference (V); I: current (A); R: resistance (Ω); ρ: resistivity (Ω m); l: length (m); A: cross-sectional area (m²); P: power (W); H: heat (J); G: galvanometer resistance (Ω); I_g: full-scale galvanometer current (A); r: internal resistance (Ω).',
+ 'q: charge (C); v: speed (m s⁻¹); B: magnetic field (T); m: mass (kg); r: path radius (m); I: current (A); R: coil radius (m); N: number of turns; n: turns per unit length (m⁻¹); μ₀: vacuum permeability (H m⁻¹); l: conductor length (m).',
+ 'τ: torque (N m); m: magnetic dipole moment (A m²); B: magnetic flux density (T); U: energy (J); M: magnetisation (A m⁻¹); V: volume (m³); H: magnetic field intensity (A m⁻¹); χ: susceptibility; μᵣ: relative permeability.',
+ 'Φ_B: magnetic flux (Wb); B: magnetic field (T); A: area (m²); θ: angle to area normal; ε: induced emf (V); N: turns; L: inductance (H); I: current (A); l: rod length (m); v: speed (m s⁻¹).',
+ 'I₀: peak current (A); I_rms: rms current (A); V₀: peak voltage (V); V_rms: rms voltage (V); R: resistance (Ω); L: inductance (H); C: capacitance (F); X_L,X_C: reactance (Ω); Z: impedance (Ω); f: frequency (Hz); φ: phase angle.',
+ 'h: Planck constant (J s); f: frequency (Hz); φ: work function (J or eV); K_max: maximum kinetic energy (J or eV); e: elementary charge (C); V₀: stopping potential (V); λ: wavelength (m); p: momentum (kg m s⁻¹); m: particle mass (kg).',
+ 'n: principal quantum number; Z: atomic number; a₀: Bohr radius (m); E_n: energy level (eV); R: Rydberg constant (m⁻¹); λ: wavelength (m); N: undecayed nuclei; N₀: initial nuclei; λ: decay constant (s⁻¹); A: activity (Bq); Δm: mass defect (kg or u); BE: binding energy (J or eV).',
+ 'I_E,I_B,I_C: emitter, base and collector currents (A); α: common-base current gain; β: common-emitter current gain; V_m: peak input voltage (V); V_dc: average DC output (V); PIV: peak inverse voltage (V).'
+];
+function inferredUnit(m,i){const t=m.toLowerCase();const rules=[[/moment of inertia|radius of gyration/,'kg m²'],[/angular velocity|angular frequency|angular speed/,'rad s⁻¹'],[/angular acceleration/,'rad s⁻²'],[/angular momentum/,'kg m² s⁻¹'],[/torque/,'N m'],[/velocity|speed|wave speed|drift velocity/,'m s⁻¹'],[/acceleration/,'m s⁻²'],[/force|buoyant|drag|coulomb/,'N'],[/pressure|stress/,'Pa'],[/field|magnetic flux density/,'T or N C⁻¹ (as applicable)'],[/potential difference|potential|emf|voltage/,'V'],[/current/,'A'],[/resistance|reactance|impedance/,'Ω'],[/capacitance/,'F'],[/energy|work|heat|binding/,'J'],[/power/,'W'],[/frequency/,'Hz'],[/time period|half-life|mean life/,'s'],[/wavelength|fringe width|radius|length|height|displacement/,'m'],[/charge/,'C'],[/flux/,'Wb'],[/surface tension/,'N m⁻¹'],[/viscosity/,'Pa s'],[/density/,'kg m⁻³'],[/resistivity/,'Ω m'],[/efficiency|susceptibility|permeability|index|gain|factor/,'dimensionless']];for(const [re,u] of rules)if(re.test(t))return u;return 'As applicable; use SI units';}
+function getF(i){
+ const base=C[i].f.map((x,j)=>({formula:x[0],meaning:x[1]||'Formula used in this chapter.',unit:inferredUnit(x[1]||x[0],i),condition:'See the chapter concept and stated assumptions.',signal:'Look for the physical quantity asked and the conditions in the question.',id:i+'.b'+j}));
+ return base.concat((EXTRA[i]||[]).map((x,j)=>({formula:x[0],meaning:x[1]||'Formula used in this chapter.',unit:x[2],condition:x[3],signal:x[4],id:i+'.e'+j})));
+}
+
+
+const pct=i=>Math.round(C[i].t.filter((_,j)=>S.done[i+'.'+j]).length/C[i].t.length*100);
+const box=(c,t)=>`<div class="box ${c}">${t}</div>`;
+const fbox=(i,j)=>{const x=getF(i)[j],k=x.id;return `<article class="formula-card" style="--h:${C[i].h}"><div class="formula">${x.formula}</div><b>${x.meaning}</b><p><small>SI unit: ${x.unit}</small></p><p><b>Use when:</b> ${x.condition}</p><p><b>Question clues:</b> ${x.signal}</p><p><b>Symbol key:</b> ${SYMBOLS[i]}</p><button onclick="mark('${k}',this)">${S.marks[k]?'★ Saved':'☆ Save formula'}</button></article>`};
+function mark(k,b){S.marks[k]=!S.marks[k];b.textContent=S.marks[k]?'★ Saved':'☆ Save';save()}
+
+function home(){const all=Math.round(C.reduce((a,_,i)=>a+pct(i),0)/16);
+$('#app').innerHTML=`<div class="hero"><h1>Class 12 Physics, one orbit at a time</h1>Maharashtra State Board · 16 chapter learning packs · MHT-CET and JEE Main practice.<br>Overall progress: ${all}%<progress max="100" value="${all}"></progress>Quiz best: ${S.score??'not taken'}${S.recent.length?'<br>Recently studied: '+S.recent.map(i=>C[i].n).join(', '):''}</div>
+<div class="actions"><button onclick="formulas()">📚 Formula Bible</button><button onclick="identification()">🎯 Identify the formula</button><button onclick="quiz()">🧠 Rotational quiz</button></div>
+${box('law','<h3>How to study each chapter</h3><b>Concepts → Board-ready definitions → derivations → formula bank → solved numericals → Board answer practice → CET/JEE concept checks → mistake revision.</b><br><small>Board answers should use correct definitions, labelled diagrams, steps and units. CET practice should focus on speed and formula selection. JEE practice should focus on reasoning and multi-concept applications.</small>')}
+<div class="grid">${C.map((c,i)=>`<button class="ch" style="--h:${c.h}" onclick="chapter(${i})">${c.i} <b>${i+1}. ${c.n}</b><br><small>${pct(i)}% checklist · open learning pack</small><progress max="100" value="${pct(i)}"></progress></button>`).join('')}</div>
+${box('tip','<h3>My notes</h3><textarea rows="4" aria-label="My notes" oninput="S.notes=this.value;save()"></textarea>')}
+${S.wrong.length?box('warn','<h3>Mistake notebook</h3>'+S.wrong.map(q=>`<p>${Q[q][0]}<br><b>${Q[q][1][0]}</b>. ${Q[q][2]}</p>`).join('')):''}`;
+$('textarea').value=S.notes}
+
+function chapter(i){const c=C[i];S.recent=[i,...S.recent.filter(x=>x!=i)].slice(0,3);save();
+$('#app').innerHTML=`<div class="hero" style="--h:${c.h}"><h1>${c.i} ${c.n}</h1><p>Class 12 Maharashtra HSC · MHT-CET · JEE Main</p><p>Chapter ${i+1} of 16</p></div><div style="--h:${c.h}">${box('','<h3>Topic checklist</h3>'+c.t.map((t,j)=>`<label><input type="checkbox" style="width:auto" ${S.done[i+'.'+j]?'checked':''} onchange="S.done['${i}.${j}']=this.checked;save()"> ${t}</label><br>`).join(''))}
+<div class="actions"><button onclick="formulas();$('#subjectChapter').value='${i}';$('#subjectChapter').dispatchEvent(new Event('change'))">📚 This chapter’s formulas</button><button onclick="identification()">🎯 Formula identification</button><button onclick="launchChapterQuiz(${i})">🧠 Test this chapter</button><button onclick="home()">← Dashboard</button></div>
+<h2 class="section-title">Complete chapter learning pack</h2>${renderStudy(i)}
+<h2 class="section-title">Formula Bible — ${c.n}</h2>${getF(i).map((_,j)=>fbox(i,j)).join('')}${i==0?lesson:''}${i==6?'<button onclick="lab()">Open the double-slit lab</button>':''}</div>`;scrollTo(0,0);typesetAll($('#app'))}
+const lesson=`<h2>Start from zero</h2>
+<p><b>Before you begin:</b> vectors, Newton’s laws, friction, work and energy.</p>
+<p>A body in circular motion keeps changing direction, so its velocity changes even at constant speed. The angle turned is θ (rad), angular velocity ω=dθ/dt, and v=ωr.</p>
+${box('law','<b>Centripetal force</b><div class="f">F = mv²/r = mω²r</div>It points to the centre. It is not a new kind of force: friction, tension, gravity or the normal force supplies it. Centrifugal force appears only in the rotating (non-inertial) frame.')}
+<h3>Derivation: banked road without friction</h3>
+<svg viewBox="0 0 320 170" role="img" aria-label="Forces on a car on a banked road"><path d="M30 150H290L30 50Z"/><rect x="135" y="69" width="38" height="20" transform="rotate(21 154 79)"/><path d="M158 72L180 14M154 80V145M154 80H70"/><text x="185" y="20">N</text><text x="160" y="142">mg</text><text x="40" y="35">to centre ←</text><path d="M70 40"/><text x="250" y="145">θ</text></svg>
+<ol><li>Forces are weight mg (down) and normal N (perpendicular to road).</li><li>No vertical acceleration: N cosθ = mg.</li><li>The horizontal part turns the car: N sinθ = mv²/r.</li><li>Divide: tanθ = v²/(rg), so <b>v = √(rg tanθ)</b>. Mass cancels.</li></ol>
+${box('','With friction coefficient μ: v_max = √[rg(tanθ+μ)/(1−μ tanθ)] and v_min = √[rg(tanθ−μ)/(1+μ tanθ)] (v_min = 0 if tanθ ≤ μ). Level road: v_max = √(μrg).')}
+<h3>Derivation: vertical circle on a string</h3>
+<ol><li>At the top, T + mg = mv²/r. The string needs T ≥ 0, so v_top ≥ √(gr).</li><li>Energy from bottom to top (height 2r): v_bottom² = v_top² + 4gr, so v_bottom ≥ √(5gr).</li><li>At the horizontal point the minimum is √(3gr).</li><li>T_bottom − T_top = 6mg.</li></ol>
+<canvas id="vc" width="400" height="260" aria-label="Vertical circle simulator"></canvas><label>Bottom speed u² = <b id="k"></b> × gr (r = 1 m)<input type="range" id="u" min="1" max="7" step="0.2" value="5"></label><p id="st"></p>
+<h3>Moment of inertia</h3>
+<p>Moment of inertia I is rotational inertia: it depends on mass and on how far the mass is from the axis. Radius of gyration K is defined by I = MK².</p>
+${box('law','<b>About central axes:</b> ring MR²; disc ½MR²; solid sphere ⅖MR²; thin hollow sphere ⅔MR²; rod (⊥, centre) ML²/12.<br><b>Perpendicular axes (flat lamina only):</b> I_z = I_x + I_y.')}
+<h3>Derivation: parallel axis theorem</h3>
+<p>Take the centre of mass as origin and shift the axis by h along x. Then I_O = Σm[(x−h)²+y²] = Σm(x²+y²) − 2hΣmx + h²Σm. Since Σmx = 0 about the centre of mass, <b>I_O = I_C + Mh²</b>.</p>
+<h3>Rolling and angular momentum</h3>
+<p>Rolling without slipping: v = ωR, KE = ½Mv²(1+K²/R²), and on an incline a = g sinθ/(1+K²/R²). Angular momentum L = Iω and τ = dL/dt, so L stays constant when external torque is zero. A skater pulling in her arms spins faster.</p>
+${box('tip','<b>Trick:</b> smaller K²/R² wins the race: solid sphere (0.4), disc (0.5), hollow sphere (0.67), ring (1).')}
+${box('warn','<b>Common mistakes:</b> using km/h without converting; applying I_z = I_x+I_y to a sphere; measuring h from an axis that does not pass through the centre of mass.')}
+<h2 class="section-title">Formula identification sheet</h2>
+${box('tip','<b>Banked road, no friction:</b> words “banking angle”, “safe speed”, “no friction” → v=√(rg tanθ).<br><b>Level road:</b> words “maximum speed”, “friction coefficient” → v_max=√(μrg).<br><b>Pure rolling:</b> words “rolls without slipping” → v=ωR and use translational + rotational kinetic energy.<br><b>Shifted parallel axis:</b> “tangent axis” or “axis parallel to centre-of-mass axis” → I=I_CM+Md².')}
+<h2 class="section-title">SI conversion mini-sheet</h2>
+<table><tr><th>Quantity</th><th>Conversion</th></tr><tr><td>Speed</td><td>km h⁻¹ × 5/18 = m s⁻¹</td></tr><tr><td>Angular measure</td><td>1 revolution = 2π rad</td></tr><tr><td>Mass</td><td>1 g = 10⁻³ kg</td></tr><tr><td>Length</td><td>1 cm = 10⁻² m; 1 mm = 10⁻³ m</td></tr><tr><td>Energy</td><td>1 kWh = 3.6×10⁶ J</td></tr></table>
+<h2 class="section-title">Solved numericals</h2>`+[
+['Easy','μ=0.4, r=50 m, g=9.8. Find the maximum speed on a level road.','v=√(μrg): friction alone gives the centripetal force.','√(0.4×50×9.8)=√196','14 m/s','Using mass; it cancels.'],
+['Moderate','r=100 m, v=72 km/h. Find the banking angle.','tanθ=v²/(rg): no friction assumed. First v=72×5/18=20 m/s.','tanθ=400/980=0.408','θ ≈ 22.2°','Substituting 72 directly.'],
+['Board','m=0.5 kg on a 1 m string, vertical circle. Find minimum bottom speed and tension difference.','v=√(5gr) and ΔT=6mg: string, gravity the only other force.','√49; 6×0.5×9.8','7 m/s; 29.4 N','Using √(gr), which is the top speed.'],
+['MHT-CET','Disc M=2 kg, R=0.1 m. Find I about a tangent perpendicular to its plane.','I=I_C+Mh² with I_C=½MR², h=R.','1.5×2×0.01','0.03 kg m²','Using the in-plane tangent result (5/4)MR².'],
+['JEE Main','A solid sphere rolls from rest down height 0.7 m. Find its speed.','Energy conservation; static friction does no work in pure rolling.','mgh=(7/10)mv², v²=10×9.8×0.7/7=9.8','v ≈ 3.13 m/s','Forgetting rotational KE.']
+].map(n=>`<details class="box ok"><summary><b>${n[0]}:</b> ${n[1]}</summary><p>Formula and why: ${n[2]}<br>Substitute: ${n[3]}<br><b>Answer: ${n[4]}</b><br>Watch out: ${n[5]}</p></details>`).join('')+`<h2>Board questions</h2><details class="box"><summary>Why are roads banked?</summary>So a horizontal component of N supplies centripetal force, reducing reliance on friction, tyre wear and skidding.</details><details class="box"><summary>State the parallel axis theorem.</summary>I about any axis equals I about the parallel axis through the centre of mass plus Mh².</details><p><button onclick="quiz()">Take the chapter quiz</button></p>`;
+
+// question, options (first is correct), explanation
+const Q=[['Minimum speed at the lowest point of a vertical circle (string):',['√(5gr)','√(gr)','√(3gr)','2√(gr)'],'Top speed √(gr) plus energy gained over 2r.'],
+['I of a ring (M, R) about its diameter:',['MR²/2','MR²','MR²/4','2MR²'],'Perpendicular axes: MR² = 2I_d.'],
+['Which reaches the bottom of an incline first (pure rolling)?',['Solid sphere','Ring','Disc','Hollow sphere'],'It has the smallest K²/R².'],
+['A skater pulls in her arms. Her rotational KE:',['increases','decreases','stays the same','becomes zero'],'KE=L²/2I; L constant and I falls. Her muscles do work.'],
+['Radius of gyration of a disc about its central axis:',['R/√2','R/2','R','√2 R'],'MK²=MR²/2.'],
+['A: Ideal banking speed is independent of mass. R: Mass cancels on dividing the force equations.',['Both true, R explains A','Both true, R does not explain A','A true, R false','A false, R true'],'N cosθ=mg and N sinθ=mv²/r give tanθ=v²/rg.']];
+let timer;
+function quiz(){let i=0,s=0,t=360;const order=()=>[0,1,2,3].sort(()=>Math.random()-.5);
+$('#app').innerHTML='<div class="box"><h2>Rotational Dynamics quiz</h2><b id="tm"></b><div id="q"></div></div>';scrollTo(0,0);
+const end=()=>{clearInterval(timer);S.score=Math.max(s,S.score||0);save();$('#q').innerHTML=`<h3>Score: ${s}/6</h3>Missed questions are in your mistake notebook on the dashboard.`};
+const show=()=>{if(i==6)return end();const o=order();$('#q').innerHTML=`<p>${i+1}. ${Q[i][0]}</p>${o.map(k=>`<p><button data-k="${k}">${Q[i][1][k]}</button></p>`).join('')}<div id="ex"></div>`;
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{const ok=b.dataset.k=='0';if(ok){s++;S.wrong=S.wrong.filter(x=>x!=i)}else if(!S.wrong.includes(i))S.wrong.push(i);save();document.querySelectorAll('[data-k]').forEach(x=>x.disabled=true);$('#ex').innerHTML=box(ok?'ok':'warn',`${ok?'Correct.':'Answer: '+Q[i][1][0]+'.'} ${Q[i][2]} <button id="nx">Next</button>`);$('#nx').onclick=()=>{i++;show()}})};
+show();timer=setInterval(()=>{if(!$('#tm'))return clearInterval(timer);$('#tm').textContent='⏱ '+t+' s';if(--t<0)end()},1000)}
+
+function formulas(){
+ $('#app').innerHTML=`<div class="hero"><h1>📚 Formula Bible & Finder</h1>Search by formula, quantity, chapter, SI unit or the words used in a question. Save important formulas for revision.</div><div class="formula-guide"><b>📖 Textbook formula format</b><br>Fractions are displayed vertically, with the numerator above the denominator. Symbols use mathematical typography instead of raw LaTeX commands. Read each formula with its meaning, SI unit, conditions and question clues.</div>
+ <input id="s" placeholder="Try: stopping potential, transformer, energy, frequency..." aria-label="Search formulas">
+ <div class="actions"><label><input type="checkbox" id="only" style="width:auto"> Saved formulas only</label><select id="subjectChapter" aria-label="Filter by chapter"><option value="">All 16 chapters</option>${C.map((c,i)=>`<option value="${i}">${i+1}. ${c.n}</option>`).join('')}</select></div><div id="r"></div>`;
+ const run=()=>{const q=$('#s').value.toLowerCase(),ch=$('#subjectChapter').value,only=$('#only').checked;let count=0,out='';
+ C.forEach((c,i)=>{if(ch!==''&&+ch!==i)return;const matches=getF(i).filter(x=>(!only||S.marks[x.id])&&(x.formula+' '+x.meaning+' '+x.unit+' '+x.condition+' '+x.signal+' '+c.n).toLowerCase().includes(q));if(matches.length){count+=matches.length;out+=`<h2 class="section-title">${c.i} ${c.n} <small>(${matches.length})</small></h2>`+matches.map(x=>fbox(i,getF(i).indexOf(x))).join('')}});
+ $('#r').innerHTML=out||box('warn','No matching formula. Try a quantity, chapter name or question clue.');};
+ $('#s').oninput=$('#only').onchange=$('#subjectChapter').onchange=run;run();
+}
+function identification(){
+ $('#app').innerHTML=`<div class="hero"><h1>🎯 Formula Identification Trainer</h1>Don't guess a formula from memory. Read the question, identify the asked quantity and conditions, then select the matching formula.</div>
+ <p><b>Universal solving workflow</b></p><ol><li><b>Asked quantity:</b> underline what the question wants.</li><li><b>Signal words:</b> identify phrases such as “maximum speed”, “stopping potential”, “resonance” or “energy stored”.</li><li><b>Conditions:</b> check series/parallel, ideal/non-ideal, small angle, constant temperature, pure rolling, etc.</li><li><b>Main formula:</b> write the direct formula for the asked quantity first.</li><li><b>Sub-formulas:</b> calculate missing values separately.</li><li><b>Substitution:</b> convert to SI units, substitute line by line and show units.</li><li><b>Final check:</b> verify unit, sign, significant figures and whether the answer is physically sensible.</li></ol>
+ <div class="box tip"><b>Numerical answer format to follow every time</b><br>Given → To find → Main formula → Why this formula? → Required sub-formula(s) → SI conversion → Substitution → Final answer with unit.</div>
+ <h2 class="section-title">Common question clues</h2><div class="formula-card"><b>“Maximum speed on a level road / friction provides centripetal force”</b><div class="formula">v_max=√(μrg)</div><small>Rotational Dynamics · level road</small></div>
+ <div class="formula-card"><b>“RMS value / peak value of sinusoidal AC”</b><div class="formula">I_rms=I₀/√2 ; V_rms=V₀/√2</div><small>AC Circuits · sinusoidal waveform</small></div>
+ <div class="formula-card"><b>“Energy stored in an inductor”</b><div class="formula">U=½LI²</div><small>Electromagnetic Induction</small></div>
+ <div class="formula-card"><b>“Energy stored in a capacitor”</b><div class="formula">U=½CV²=Q²/(2C)=½QV</div><small>Electrostatics</small></div>
+ <div class="formula-card"><b>“Stopping potential / maximum kinetic energy”</b><div class="formula">K_max=eV₀=hf−φ</div><small>Dual Nature</small></div>
+ <div class="formula-card"><b>“Resonance in series LCR”</b><div class="formula">f₀=1/(2π√LC), X_L=X_C, Z=R</div><small>AC Circuits</small></div>
+ <div class="formula-card"><b>“Terminal speed of a small sphere in a viscous liquid”</b><div class="formula">v_t=2r²(ρ_s−ρ_f)g/(9η)</div><small>Fluids · Stokes law conditions</small></div>
+ <button onclick="formulas()">Open full Formula Bible</button>`;
+ scrollTo(0,0);
+}
+function lab(){$('#app').innerHTML=`<h1>Young’s double-slit lab</h1><canvas id="y" width="600" height="160" aria-label="Fringe pattern, 20 mm wide"></canvas>${[['l','Wavelength (nm)',400,700,10,550],['d','Slit separation (mm)',0.1,1,0.05,0.3],['D','Screen distance (m)',0.5,2,0.1,1]].map(a=>`<label>${a[1]}: <b id="v${a[0]}"></b><input type="range" id="${a[0]}" min="${a[2]}" max="${a[3]}" step="${a[4]}" value="${a[5]}"></label>`).join('')}<p class="box f" id="b"></p>`;
+const g=$('#y').getContext('2d'),run=()=>{const [l,d,D]=['l','d','D'].map(k=>{$('#v'+k).textContent=$('#'+k).value;return +$('#'+k).value}),b=l*1e-6*D/d;g.clearRect(0,0,600,160);const h=l<450?260:l<495?215:l<570?120:l<590?55:l<620?30:0;for(let x=0;x<600;x++){const y=(x-300)/30,I=Math.cos(Math.PI*y/b)**2;g.fillStyle=`hsl(${h} 100% ${I*55}%)`;g.fillRect(x,0,1,160)}$('#b').textContent=`Fringe width β = λD/d = ${b.toFixed(2)} mm (screen shown: 20 mm)`};['l','d','D'].forEach(k=>$('#'+k).oninput=run);run()}
+
+// vertical circle animation
+let th=0,w=0,p=null,last=0;
+function reset(){const u=$('#u').value;th=0;w=Math.sqrt(u*9.8);p=null;$('#k').textContent=u}
+document.addEventListener('input',e=>{if(e.target.id=='u')reset()});
+function tick(now){requestAnimationFrame(tick);const c=$('#vc');if(!c){last=0;return}if(!last){reset();last=now}let dt=Math.min((now-last)/1000,.03);last=now;
+for(let n=0;n<10;n++){const h=dt/10;if(p){p.vy-=9.8*h;p.x+=p.vx*h;p.y+=p.vy*h;if(Math.hypot(p.x,p.y)>=1){reset();break}}else{w-=9.8*Math.sin(th)*h;th+=w*h;if(w*w+9.8*Math.cos(th)<0){const x=Math.sin(th),y=-Math.cos(th);p={x,y,vx:w*Math.cos(th),vy:w*Math.sin(th)}}}}
+const x=p?p.x:Math.sin(th),y=p?p.y:-Math.cos(th),g=c.getContext('2d');g.clearRect(0,0,400,260);g.strokeStyle='#667';g.beginPath();g.arc(200,130,100,0,7);g.stroke();if(!p){g.strokeStyle='#fff';g.beginPath();g.moveTo(200,130);g.lineTo(200+100*x,130-100*y);g.stroke()}g.fillStyle='#ffcc33';g.beginPath();g.arc(200+100*x,130-100*y,10,0,7);g.fill();
+const u=$('#u').value,m=u>=5?'Completes the circle.':u>2?'String goes slack above the horizontal.':'Swings back and forth.';if($('#st').textContent!=m)$('#st').textContent=m}
+requestAnimationFrame(tick);
+
+
+// Complete chapter teaching packs: core theory, board-ready definitions, derivations,
+// worked examples, written-answer practice and exam-level application checks.
+const STUDY = [
+{
+intro:`Rotational motion describes the turning of a rigid body about an axis. Every particle of a rigid body has the same angular displacement, angular velocity and angular acceleration, while its linear speed depends on its distance from the axis.`,
+concepts:[['Angular variables','Angular displacement θ is measured in radians. Angular velocity is the rate of change of angular displacement, and angular acceleration is the rate of change of angular velocity. For constant angular acceleration, use the rotational analogues of the linear kinematic equations.'],['Torque and rotational inertia','Torque is the turning effect of a force. Its magnitude is rF sin θ. Moment of inertia depends on both the mass and its distribution relative to the selected axis; it is not a property of the body alone.'],['Angular momentum','For a rigid body rotating about a fixed principal axis, L = Iω. If net external torque is zero, angular momentum remains constant. A change in moment of inertia therefore changes angular speed.'],['Rolling motion','Pure rolling combines translation of the centre of mass and rotation about the centre. The no-slip condition is v = ωR. Total kinetic energy contains both translational and rotational parts.']],
+defs:[['Moment of inertia','The moment of inertia of a body about a given axis is the sum of the products of the masses of its particles and the squares of their perpendicular distances from that axis.'],['Radius of gyration','The radius of gyration is the distance from the axis at which the entire mass of the body may be assumed concentrated without changing its moment of inertia.'],['Torque','Torque is the moment of a force about an axis and is equal to the product of the force and the perpendicular distance of its line of action from the axis.'],['Angular momentum','Angular momentum of a rigid body about a fixed axis is the product of its moment of inertia and angular velocity.']],
+deriv:[['Banking of a road (without friction)','Resolve the normal reaction N. Vertical balance gives N cos θ = mg. The horizontal component provides centripetal force: N sin θ = mv²/r. Dividing the equations gives tan θ = v²/(rg), hence v = √(rg tan θ).'],['Parallel-axis theorem','Let an axis through the centre of mass be shifted by perpendicular distance d to a parallel axis. Expanding Σm[(x−d)²+y²], the cross term vanishes because Σmx = 0 at the centre of mass. Therefore I = I₍CM₎ + Md².'],['Minimum speed in a vertical circle','At the highest point, for a just-taut string T = 0, so mg = mv²/r and v_top = √(gr). Conservation of mechanical energy from bottom to top gives ½mv_bottom² = ½mv_top² + mg(2r), so v_bottom = √(5gr).']],
+examples:[['Banked road','A vehicle moves at 20 m s⁻¹ on a frictionless banked road of radius 100 m. Find the banking angle.','tan θ = v²/(rg).','tan θ = 400/980 = 0.408; θ ≈ 22.2°.','Convert speed to m s⁻¹ before substitution.'],['Rolling sphere','A solid sphere rolls without slipping from a vertical height of 0.70 m. Find its speed at the bottom.','mgh = ½mv² + ½Iω²; for a solid sphere I = 2mR²/5 and ω = v/R.','mgh = (7/10)mv², so v = √(10gh/7) ≈ 3.13 m s⁻¹.','Do not use translational kinetic energy alone.']],
+board:[['Why is a flywheel made heavy at its rim?','A larger moment of inertia helps it store more rotational kinetic energy for a given angular speed and reduces fluctuations in angular speed.'],['State the law of conservation of angular momentum.','If the net external torque acting on a system is zero, its total angular momentum remains constant in magnitude and direction.'],['Why does a skater spin faster on pulling in the arms?','With negligible external torque, angular momentum Iω is conserved. Pulling in the arms decreases I, so ω increases.']],
+mcq:[['A solid sphere and a ring of equal mass and radius roll down the same incline. Which reaches first?',['Solid sphere','Ring','Both together','Depends only on mass'],0,'The solid sphere has the smaller I/(MR²), so a larger fraction of gravitational energy becomes translational kinetic energy.'],['For pure rolling, the relation between centre speed and angular speed is:',['v = ωR','v = ω/R','v = ωR²','v = R/ω'],0,'The point of contact is instantaneously at rest relative to the surface.']]
+},
+{
+intro:`A fluid is a substance that can flow. Fluid mechanics in this chapter connects pressure, buoyancy, surface tension, viscosity and ideal-fluid flow.`,
+concepts:[['Pressure in a fluid','At a depth h below a free surface, pressure is greater by ρgh. Pressure at a point in a static fluid acts equally in all directions.'],['Buoyancy','A body immersed in a fluid experiences an upward buoyant force equal to the weight of the fluid displaced. Floating equilibrium requires buoyant force to balance weight.'],['Surface tension','Molecular cohesion makes a liquid surface behave like a stretched membrane. Surface tension is force per unit length, or equivalently surface energy per unit area.'],['Viscosity','Viscosity measures internal resistance to flow. For a small sphere moving slowly through a viscous liquid, Stokes’ law gives the viscous drag.'],['Bernoulli principle','For steady, incompressible, non-viscous flow along a streamline, pressure energy, kinetic energy per unit volume and gravitational potential energy per unit volume have a constant sum.']],
+defs:[['Pressure','Pressure is the normal force acting per unit area of a surface.'],['Surface tension','Surface tension is the tangential force per unit length acting on either side of an imaginary line drawn on the free surface of a liquid.'],['Coefficient of viscosity','The coefficient of viscosity is the tangential force per unit area required to maintain a unit velocity gradient between adjacent layers of a fluid.'],['Terminal velocity','Terminal velocity is the constant maximum speed attained by a body falling through a fluid when the resultant force on it becomes zero.']],
+deriv:[['Pressure at depth','Consider a liquid column of height h and cross-sectional area A. Its weight is ρAhg. Pressure difference is weight/area = ρgh. Thus P = P₀ + ρgh.'],['Capillary rise','For a capillary of radius r, the upward vertical component of surface tension around the circumference is 2πrT cos θ. At equilibrium it balances the liquid-column weight πr²hρg. Hence h = 2T cos θ/(rρg).'],['Terminal speed using Stokes’ law','At terminal speed, weight minus buoyancy equals viscous drag: (4/3)πr³(ρs−ρf)g = 6πηrv. Solving gives vₜ = 2r²(ρs−ρf)g/(9η).']],
+examples:[['Pressure','Find the gauge pressure 5 m below the surface of water (ρ = 1000 kg m⁻³, g = 9.8 m s⁻²).','P_g = ρgh.','P_g = 1000 × 9.8 × 5 = 4.9 × 10⁴ Pa.','Gauge pressure excludes atmospheric pressure.'],['Capillary rise','For water, T = 0.072 N m⁻¹, r = 0.5 mm, θ = 0°, ρ = 1000 kg m⁻³. Find rise.','h = 2T cos θ/(rρg).','h = 0.144/(0.0005 × 1000 × 9.8) ≈ 0.0294 m = 2.94 cm.','Convert millimetres to metres.']],
+board:[['Why are small liquid drops spherical?','Surface tension tends to minimise surface area. For a fixed volume, a sphere has the minimum surface area.'],['State Archimedes’ principle.','A body wholly or partially immersed in a fluid experiences an upward buoyant force equal to the weight of the fluid displaced by it.'],['Why does pressure increase with depth?','The pressure at a deeper point supports a taller column of liquid; the hydrostatic pressure increase is ρgh.']],
+mcq:[['If the radius of a capillary tube is halved, the capillary rise becomes:',['Double','Half','Four times','Unchanged'],0,'For fixed liquid and contact angle, h is inversely proportional to r.'],['Excess pressure inside a soap bubble of radius r is:',['4T/r','2T/r','T/r','8T/r'],0,'A soap bubble has two liquid-air surfaces.']]
+},
+{
+intro:`The kinetic theory explains macroscopic gas properties through the random motion of molecules. Radiation topics connect temperature with the spectrum and power emitted by hot bodies.`,
+concepts:[['Molecular model','Gas molecules are in continuous random motion. Their collisions are elastic in the ideal model, and molecular volume is negligible compared with the container volume.'],['Pressure and temperature','Gas pressure arises from molecular momentum transfer at the walls. Absolute temperature is proportional to the average translational kinetic energy per molecule.'],['Molecular speeds','Most probable, average and root-mean-square speeds are different statistical measures. For a given gas, c_rms is greatest, then c_avg, then c_mp.'],['Thermal radiation','A black body is an ideal absorber and emitter. Wien’s law relates peak wavelength to temperature; Stefan–Boltzmann law relates total emitted power to the fourth power of absolute temperature.']],
+defs:[['Ideal gas','An ideal gas is a model gas whose molecules are treated as point particles with negligible intermolecular forces except during perfectly elastic collisions.'],['Mean free path','Mean free path is the average distance travelled by a molecule between two successive collisions.'],['Black body','A black body is an ideal body that absorbs all incident radiation, irrespective of wavelength and direction, and is also a perfect emitter.'],['Emissivity','Emissivity is the ratio of the emissive power of a surface to that of a black body at the same temperature.']],
+deriv:[['Pressure of an ideal gas','For N molecules of mass m in a cube of side l, molecular impacts produce pressure P = Nm⟨c²⟩/(3V). Since ρ = Nm/V and c_rms² = ⟨c²⟩, P = ⅓ρc_rms².'],['RMS speed','Using PV = NkT and P = ⅓ρc_rms² with ρ = Nm/V gives c_rms² = 3kT/m = 3RT/M. Therefore c_rms = √(3RT/M).'],['Wien displacement law application','Wien’s law is λ_max T = b. At higher temperature, the peak wavelength decreases; therefore the peak shifts towards shorter wavelengths.']],
+examples:[['RMS speed','Find the rms speed of oxygen at 300 K (M = 0.032 kg mol⁻¹, R = 8.31 J mol⁻¹ K⁻¹).','c_rms = √(3RT/M).','c_rms = √(3 × 8.31 × 300/0.032) ≈ 484 m s⁻¹.','Use molar mass in kg mol⁻¹.'],['Wien law','Estimate the peak wavelength for a body at 3000 K.','λ_max = b/T.','λ_max = 2.898 × 10⁻³/3000 ≈ 9.66 × 10⁻⁷ m.','This lies in the near infrared.']],
+board:[['Why does the rms speed increase with temperature?','The mean translational kinetic energy per molecule is proportional to absolute temperature; hence rms speed is proportional to √T.'],['What is a black body?','An ideal body that absorbs all incident radiation and emits the maximum possible radiation at a given temperature.'],['State Wien’s displacement law.','The wavelength corresponding to maximum intensity of black-body radiation is inversely proportional to its absolute temperature.']],
+mcq:[['At the same temperature, which speed is greatest?',['RMS speed','Average speed','Most probable speed','All equal'],0,'The Maxwell speed distribution gives c_rms > c_avg > c_mp.'],['If absolute temperature is increased four times, rms speed becomes:',['Twice','Four times','Half','One-fourth'],0,'c_rms is proportional to the square root of T.']]
+},
+{
+intro:`Thermodynamics studies heat, work, temperature and internal energy. The first law is energy conservation applied to thermal systems; the second law determines the direction and limitations of heat engines.`,
+concepts:[['Thermal equilibrium','The zeroth law states that if two systems are separately in thermal equilibrium with a third system, they are in thermal equilibrium with each other. This establishes temperature as a measurable property.'],['First law','Heat supplied to a system is used to increase internal energy and to do work by the system: Q = ΔU + W. Be consistent about the sign convention.'],['Thermodynamic processes','Isochoric: volume constant; isobaric: pressure constant; isothermal: temperature constant; adiabatic: no heat exchange. A cyclic process returns to its initial state, so net change in internal energy is zero.'],['Heat engines','A heat engine absorbs heat from a hot reservoir, performs work and rejects remaining heat to a cold reservoir. No engine operating in a cycle can convert all absorbed heat into work.']],
+defs:[['Thermodynamic system','A specified quantity of matter or region in space selected for thermodynamic study is called a thermodynamic system.'],['Isothermal process','A thermodynamic process occurring at constant temperature is called an isothermal process.'],['Adiabatic process','A process in which no heat enters or leaves the system is called an adiabatic process.'],['Heat engine','A device operating in a cycle that absorbs heat, converts part of it into work and rejects the remaining heat to a sink is called a heat engine.']],
+deriv:[['Work in an isobaric process','At constant pressure P, a small work increment is dW = P dV. Integrating from V₁ to V₂ gives W = P(V₂−V₁).'],['Isothermal work for an ideal gas','For a reversible isothermal process, P = nRT/V. Thus W = ∫P dV = nRT ∫(dV/V) = nRT ln(V₂/V₁).'],['Carnot efficiency','For a reversible engine, Q_H/T_H = Q_C/T_C. Efficiency η = (Q_H−Q_C)/Q_H = 1−Q_C/Q_H = 1−T_C/T_H. Temperatures must be in kelvin.']],
+examples:[['First law','A gas absorbs 500 J heat and does 180 J work. Find change in internal energy.','Q = ΔU + W, so ΔU = Q−W.','ΔU = 500−180 = 320 J.','Work done by the gas is positive in this convention.'],['Carnot engine','A Carnot engine works between 500 K and 300 K. Find efficiency.','η = 1−T_C/T_H.','η = 1−300/500 = 0.40 = 40%.','Use kelvin, not Celsius.']],
+board:[['State the first law of thermodynamics.','The heat supplied to a system is equal to the increase in its internal energy plus the work done by the system.'],['Why is the work done in an isochoric process zero?','Volume does not change, so dV = 0 and W = ∫P dV = 0.'],['State the second law in heat-engine form.','It is impossible for a cyclic heat engine to convert all the heat absorbed from a source completely into work.']],
+mcq:[['For one complete cycle, the change in internal energy is:',['Zero','Positive','Negative','Equal to work'],0,'Internal energy is a state function and the final state equals the initial state.'],['For an ideal gas in an isothermal process, ΔU is:',['Zero','Equal to Q','Equal to W','Always negative'],0,'Ideal-gas internal energy depends only on temperature.']]
+},
+{
+intro:`Oscillatory motion repeats about an equilibrium position. Simple harmonic motion is a special case in which acceleration is directly proportional to displacement and directed towards the mean position.`,
+concepts:[['Condition for SHM','The restoring acceleration must be proportional to displacement and opposite in direction: a = −ω²x. The negative sign indicates acceleration towards equilibrium.'],['Phase and amplitude','Amplitude is the maximum displacement. Phase describes the state of oscillation. Angular frequency ω determines how quickly phase changes.'],['Energy in SHM','For ideal undamped SHM, total mechanical energy is constant. Kinetic energy is maximum at the mean position and potential energy is maximum at the extremes.'],['Simple pendulum','For small angular oscillations, restoring torque leads to SHM and the period depends on length and g, not on bob mass.']],
+defs:[['Periodic motion','Motion that repeats itself after equal intervals of time is called periodic motion.'],['Simple harmonic motion','A periodic motion in which acceleration is directly proportional to displacement from the mean position and is always directed towards it is called SHM.'],['Amplitude','The maximum displacement of an oscillating particle from its mean position is called amplitude.'],['Time period','The time taken by an oscillating particle to complete one full oscillation is called its time period.']],
+deriv:[['Spring-mass time period','For a spring, restoring force F = −kx. By Newton’s law, m d²x/dt² = −kx, so d²x/dt² = −(k/m)x. Hence ω = √(k/m) and T = 2π√(m/k).'],['Simple pendulum time period','For small θ, sin θ ≈ θ. The tangential equation becomes d²θ/dt² = −(g/l)θ, which is SHM with ω = √(g/l). Therefore T = 2π√(l/g).'],['Energy in SHM','At displacement x, potential energy is ½mω²x² and kinetic energy is ½mω²(A²−x²). Their sum is ½mω²A², independent of x.']],
+examples:[['Spring oscillator','A 0.5 kg mass is attached to a spring of force constant 200 N m⁻¹. Find the time period.','T = 2π√(m/k).','T = 2π√(0.5/200) ≈ 0.314 s.','Use mass in kg and k in N m⁻¹.'],['Pendulum','Find the period of a 1 m simple pendulum (g = 9.8 m s⁻²).','T = 2π√(l/g).','T = 2π√(1/9.8) ≈ 2.01 s.','Formula assumes small oscillations.']],
+board:[['Why is SHM called a special periodic motion?','All SHM is periodic, but periodic motion need not have acceleration proportional to displacement and directed towards the mean position.'],['At which position is the speed maximum in SHM?','At the mean position, where displacement and potential energy are zero and kinetic energy is maximum.'],['Does the mass of a simple pendulum bob affect its time period?','No. The period T = 2π√(l/g) is independent of bob mass for small oscillations.']],
+mcq:[['At x = A/2, the speed in SHM is:',['(√3/2)ωA','ωA/2','ωA','Zero'],0,'Use v = ω√(A²−x²).'],['If pendulum length becomes four times, its period becomes:',['Twice','Four times','Half','Unchanged'],0,'T is proportional to √l.']]
+},
+{
+intro:`The superposition principle states that when two or more waves overlap, the resultant displacement is the algebraic sum of their individual displacements. It explains interference, stationary waves and beats.`,
+concepts:[['Progressive waves','A progressive wave transfers energy through a medium without net transport of matter. The wave equation contains position and time through its phase.'],['Superposition','When waves overlap, their instantaneous displacements add. The resulting amplitude depends on phase difference.'],['Stationary waves','Two identical waves travelling in opposite directions produce nodes and antinodes. There is no net energy transfer along an ideal stationary wave.'],['Beats','Two waves of nearly equal frequencies produce periodic waxing and waning of intensity. Beat frequency is the absolute difference of the two frequencies.']],
+defs:[['Node','A point in a stationary wave where the displacement is always zero is called a node.'],['Antinode','A point in a stationary wave where the displacement amplitude is maximum is called an antinode.'],['Beat','The periodic variation in loudness produced by superposition of two sound waves of slightly different frequencies is called beats.'],['Fundamental frequency','The lowest natural frequency of vibration of a system is called its fundamental frequency.']],
+deriv:[['Speed of a wave on a stretched string','For a string under tension T and linear mass density μ, the transverse wave speed is v = √(T/μ). Increasing tension increases speed; increasing mass per unit length decreases it.'],['Stationary wave on a string fixed at both ends','Both ends are nodes. For the nth harmonic, L = nλ/2, so λ = 2L/n and f_n = nv/(2L).'],['Beat frequency','If the component frequencies are f₁ and f₂, the relative phase changes at |f₁−f₂| cycles per second. Therefore the beat frequency is f_b = |f₁−f₂|.']],
+examples:[['String frequency','A 0.8 m string has wave speed 160 m s⁻¹. Find its fundamental frequency.','f₁ = v/(2L).','f₁ = 160/(1.6) = 100 Hz.','For the fundamental, n = 1.'],['Beats','Two tuning forks have frequencies 256 Hz and 260 Hz. Find beats per second.','f_b = |f₁−f₂|.','f_b = |260−256| = 4 Hz.','Beat frequency is not the average frequency.']],
+board:[['What is a stationary wave?','A wave pattern formed by superposition of two waves of equal frequency, amplitude and speed travelling in opposite directions is called a stationary wave.'],['Differentiate between node and antinode.','At a node displacement is always zero; at an antinode displacement amplitude is maximum.'],['What is the condition for beats?','Two waves of nearly equal frequencies and comparable amplitudes must superpose in the same region.']],
+mcq:[['The distance between two consecutive nodes is:',['λ/2','λ/4','λ','2λ'],0,'Adjacent nodes are separated by half a wavelength.'],['A closed organ pipe supports:',['Odd harmonics only','All harmonics','Even harmonics only','No harmonics'],0,'The closed end is a node and open end an antinode.']]
+},
+{
+intro:`Wave optics explains phenomena that require the wave nature of light, especially interference, diffraction and polarisation. Huygens’ principle gives a geometrical construction for wavefront propagation.`,
+concepts:[['Huygens’ principle','Every point on a wavefront acts as a source of secondary wavelets. The new wavefront is the forward envelope of these wavelets.'],['Interference','Coherent sources have the same frequency and a constant phase difference. Constructive interference gives bright fringes; destructive interference gives dark fringes.'],['Young’s double-slit experiment','Two coherent slits produce alternate bright and dark fringes. Fringe width increases with wavelength and screen distance, and decreases with slit separation.'],['Diffraction','Diffraction is the spreading of waves around obstacles or through apertures. It is prominent when aperture dimensions are comparable to wavelength.'],['Polarisation','Polarisation demonstrates that light is transverse. Malus’ law gives transmitted intensity through an analyser.']],
+defs:[['Wavefront','A surface joining all points of a wave that are in the same phase is called a wavefront.'],['Coherent sources','Sources that emit waves of the same frequency and maintain a constant phase difference are called coherent sources.'],['Interference','The redistribution of intensity due to superposition of two or more coherent light waves is called interference.'],['Polarisation','The phenomenon of restricting the vibrations of light to one direction perpendicular to its direction of propagation is called polarisation.']],
+deriv:[['Fringe width in YDSE','For slit separation d and screen distance D, path difference at transverse coordinate y is approximately dy/D. Bright fringe condition gives y_n = nλD/d. The separation of successive bright fringes is β = λD/d.'],['Single-slit diffraction minima','For slit width a, the path difference between contributions from the top and bottom edges is a sin θ. Minima occur when a sin θ = nλ, n = 1,2,3…'],['Malus’ law','For plane-polarised light incident on an analyser at angle θ, the electric-field component along the transmission axis is E cos θ. Since intensity is proportional to amplitude squared, I = I₀ cos² θ.']],
+examples:[['YDSE','λ = 600 nm, D = 1.5 m and d = 0.5 mm. Find fringe width.','β = λD/d.','β = (600×10⁻⁹×1.5)/(0.5×10⁻³) = 1.8×10⁻³ m = 1.8 mm.','Convert nm and mm to metres.'],['Malus law','Unpolarised light of intensity 80 W m⁻² passes through an ideal polariser and then an analyser at 60°. Find output intensity.','After first polariser I₁ = I₀/2; then I = I₁ cos²60°.','I = 40 × 1/4 = 10 W m⁻².','The first polariser halves unpolarised intensity.']],
+board:[['Why are two independent lamps not coherent sources?','Their phase difference changes randomly with time, so a stable interference pattern is not obtained.'],['State two conditions for sustained interference.','The sources should be coherent and have the same frequency; their amplitudes should be comparable for good visibility.'],['What does polarisation establish about light?','It establishes that light is a transverse wave.']],
+mcq:[['In YDSE, if slit separation is doubled, fringe width becomes:',['Half','Double','Four times','Unchanged'],0,'β is inversely proportional to d.'],['The central maximum in single-slit diffraction is:',['Twice as wide as a secondary maximum','Narrower','Same width','Absent'],0,'The central maximum extends between first minima on both sides.']]
+},
+{
+intro:`Electrostatics deals with electric charges at rest, the fields and potentials they create, and the storage of energy in capacitors.`,
+concepts:[['Charge and Coulomb law','Like charges repel and unlike charges attract. Coulomb force acts along the line joining two point charges and follows an inverse-square dependence.'],['Electric field','Electric field at a point is force per unit positive test charge. The field due to several charges is the vector sum of individual fields.'],['Electric potential','Potential is work done per unit positive test charge in bringing it from infinity to the point, without acceleration. Potential is a scalar.'],['Gauss law','The total electric flux through a closed surface equals enclosed charge divided by ε₀. Symmetry is essential when using Gauss law to calculate E simply.'],['Capacitors','A capacitor stores charge and electrical energy. Its capacitance depends on geometry and dielectric medium, not on the charge stored for a linear dielectric.']],
+defs:[['Electric field intensity','Electric field intensity at a point is the force experienced by a unit positive test charge placed at that point.'],['Electric potential','Electric potential at a point is the work done per unit positive test charge in bringing it from infinity to that point.'],['Electric dipole','An electric dipole consists of two equal and opposite charges separated by a small distance.'],['Capacitance','Capacitance is the ratio of charge on either plate to the potential difference between the plates.']],
+deriv:[['Field due to an infinite plane sheet','Choose a cylindrical Gaussian pillbox of end area A. Flux passes through two flat ends, giving 2EA = σA/ε₀. Therefore E = σ/(2ε₀). For a conductor surface, the field just outside is σ/ε₀.'],['Potential due to a point charge','The potential at distance r is the negative line integral of electric field from infinity to r. For E = kq/r², V = kq/r.'],['Parallel-plate capacitor','For plate area A and separation d, E = σ/ε₀ and V = Ed. Since Q = σA, C = Q/V = ε₀A/d. With a dielectric completely filling the gap, C = κε₀A/d.']],
+examples:[['Coulomb force','Two charges 2 μC and 3 μC are separated by 0.3 m in vacuum. Find force magnitude.','F = k|q₁q₂|/r².','F = 9×10⁹ × (2×10⁻⁶)(3×10⁻⁶)/(0.3)² = 0.60 N.','Convert microcoulombs to coulombs.'],['Capacitor energy','A 4 μF capacitor is charged to 100 V. Find stored energy.','U = ½CV².','U = 0.5 × 4×10⁻⁶ × 100² = 0.020 J.','Use capacitance in farads.']],
+board:[['Why is electric potential a scalar?','Work done per unit charge is scalar; potential has magnitude and sign but no direction.'],['State Gauss law.','The total electric flux through any closed surface is equal to the net charge enclosed divided by the permittivity of free space.'],['What is dielectric polarisation?','When a dielectric is placed in an electric field, its bound positive and negative charges are displaced slightly in opposite directions, producing electric dipoles.']],
+mcq:[['Inside a conductor in electrostatic equilibrium, electric field is:',['Zero','Maximum','Infinite','Depends on shape'],0,'Free charges redistribute until the internal field vanishes.'],['Two identical capacitors in parallel have equivalent capacitance:',['2C','C/2','C','4C'],0,'Capacitances add in parallel.']]
+},
+{
+intro:`Current electricity studies charge flow in conductors and circuits. It combines microscopic drift motion with macroscopic circuit laws and measurement instruments.`,
+concepts:[['Current and drift velocity','Electric current is charge crossing a cross-section per unit time. In a metal, electrons drift opposite to conventional current.'],['Resistance and resistivity','Resistance depends on dimensions and material: R = ρl/A. Resistivity is a material property at a specified temperature.'],['Circuit laws','Kirchhoff’s junction rule follows conservation of charge; loop rule follows conservation of energy. Apply consistent signs to current and potential changes.'],['Bridge and potentiometer','A balanced Wheatstone bridge compares resistance ratios. A potentiometer measures emf by a null method and draws no current from the test cell at balance.'],['Galvanometer conversion','A low resistance shunt in parallel converts a galvanometer into an ammeter. A high resistance in series converts it into a voltmeter.']],
+defs:[['Electric current','The rate of flow of electric charge through any cross-section of a conductor is called electric current.'],['Drift velocity','The average velocity acquired by charge carriers in a conductor under an applied electric field is called drift velocity.'],['EMF','The electromotive force of a cell is the energy supplied by the cell per unit charge in driving charge around the complete circuit.'],['Potentiometer','A potentiometer is an instrument that measures potential difference or compares emfs using the null-deflection method.']],
+deriv:[['Relation between current and drift velocity','In time dt, carriers of number density n and charge q in a conductor of area A move a distance v_d dt. Charge crossing is dq = nqAv_d dt. Thus I = dq/dt = nqAv_d.'],['Wheatstone bridge balance','At balance, galvanometer current is zero and the two junctions connected to it are at equal potential. Equating potential drops gives P/Q = R/S.'],['Ammeter and voltmeter conversion','For an ammeter, shunt S is parallel to galvanometer G: I_gG = (I−I_g)S, so S = I_gG/(I−I_g). For a voltmeter of range V, series resistance R_s = V/I_g − G.']],
+examples:[['Wire resistance','A wire has ρ = 1.7×10⁻⁸ Ω m, length 2 m and area 1 mm². Find resistance.','R = ρl/A.','R = (1.7×10⁻⁸ × 2)/(1×10⁻⁶) = 0.034 Ω.','1 mm² = 10⁻⁶ m².'],['Cell terminal voltage','A cell of emf 2 V and internal resistance 0.5 Ω supplies 1 A. Find terminal voltage.','V = E−Ir.','V = 2−(1)(0.5) = 1.5 V.','For a discharging cell, terminal voltage is less than emf.']],
+board:[['Why is an ammeter connected in series?','It measures the same current flowing through the circuit branch. Its resistance is made very small so it does not appreciably change the current.'],['Why is a voltmeter connected in parallel?','It measures potential difference between two points. Its very high resistance makes the current drawn negligible.'],['Why is a potentiometer more accurate than a voltmeter for comparing emfs?','At balance it draws no current from the test cell, so there is no error due to internal resistance and loading.']],
+mcq:[['To convert a galvanometer into an ammeter, connect:',['Low resistance in parallel','High resistance in parallel','Low resistance in series','High resistance in series'],0,'The shunt carries most of the current.'],['At the balance point of a potentiometer, galvanometer current is:',['Zero','Maximum','Equal to cell current','Infinite'],0,'The null method means no potential difference across the galvanometer branch.']]
+},
+{
+intro:`A magnetic field is produced by moving charges and electric currents. The chapter studies magnetic force, fields due to currents and the motion of charged particles in magnetic fields.`,
+concepts:[['Lorentz force','A charge q moving with velocity v in electric and magnetic fields experiences F = q(E + v×B). Magnetic force is perpendicular to velocity and field.'],['Charged particle motion','When v is perpendicular to a uniform B, magnetic force provides centripetal force and the path is circular. When v has a parallel component, the path is helical.'],['Biot–Savart law','The magnetic field contribution due to a current element depends on current, element length, distance and orientation. Use superposition for the total field.'],['Ampere’s circuital law','The line integral of B around a closed path is μ₀ times the current enclosed. It is especially useful for highly symmetric current distributions.']],
+defs:[['Magnetic field','The region around a magnet or current-carrying conductor in which a magnetic force can be experienced is called a magnetic field.'],['Lorentz force','The total force experienced by a charged particle due to electric and magnetic fields is called Lorentz force.'],['Cyclotron','A cyclotron is a device used to accelerate charged particles using a perpendicular magnetic field and an alternating electric field.'],['One tesla','One tesla is the magnetic flux density that exerts a force of one newton on a one-metre conductor carrying one ampere when perpendicular to the field.']],
+deriv:[['Circular path radius','For v perpendicular to B, |q|vB = mv²/r. Cancelling v gives r = mv/(|q|B). The magnetic force changes direction, not speed.'],['Field near a long straight wire','Using Ampere’s law on a circular path of radius r, B(2πr) = μ₀I. Hence B = μ₀I/(2πr).'],['Field inside a long solenoid','For an ideal long solenoid, Ampere’s law gives Bℓ = μ₀(NI) over length ℓ. With n = N/ℓ, B = μ₀nI.']],
+examples:[['Charged particle','A proton moves at 2×10⁶ m s⁻¹ perpendicular to a 0.5 T field. Find orbit radius.','r = mv/(qB).','r = (1.67×10⁻²⁷ × 2×10⁶)/(1.6×10⁻¹⁹ × 0.5) ≈ 0.0418 m.','Use proton mass and elementary charge.'],['Straight wire','A long wire carries 10 A. Find B at 5 cm.','B = μ₀I/(2πr).','B = (4π×10⁻⁷ × 10)/(2π×0.05) = 4×10⁻⁵ T.','Convert centimetres to metres.']],
+board:[['Why does magnetic force do no work on a moving charge?','Magnetic force is perpendicular to instantaneous velocity, so its work F·ds is zero. It changes direction but not kinetic energy.'],['What is the principle of a cyclotron?','A charged particle is accelerated repeatedly by an alternating electric field while a perpendicular magnetic field bends it into a circular path.'],['State Ampere’s circuital law.','The line integral of magnetic field around a closed path is equal to μ₀ times the net current enclosed by that path.']],
+mcq:[['A charged particle enters a uniform magnetic field parallel to it. Its path is:',['Straight line','Circle','Helix','Parabola'],0,'Magnetic force qvB sinθ is zero for θ = 0°.'],['If speed of a charged particle is doubled in a perpendicular field, radius becomes:',['Double','Half','Four times','Unchanged'],0,'r is proportional to v.']]
+},
+{
+intro:`Magnetic materials respond differently to an applied magnetic field. Their behaviour is described using magnetisation, magnetic intensity, susceptibility and permeability.`,
+concepts:[['Magnetisation','Magnetisation is the net magnetic dipole moment per unit volume. It describes the magnetic response of a material.'],['Magnetic susceptibility','Susceptibility χ relates magnetisation to magnetic field intensity for a linear isotropic material: M = χH.'],['Material classes','Diamagnetic materials are weakly repelled; paramagnetic materials are weakly attracted; ferromagnetic materials can show strong magnetisation and domains.'],['Hysteresis','In ferromagnets, magnetisation lags behind the applied field. The hysteresis loop shows retentivity, coercivity and energy loss per cycle per unit volume.']],
+defs:[['Magnetisation','Magnetisation is the net magnetic dipole moment developed per unit volume of a magnetic material.'],['Magnetic susceptibility','Magnetic susceptibility is the ratio of magnetisation to magnetic field intensity for a linear magnetic material.'],['Retentivity','Retentivity is the ability of a magnetic material to retain magnetisation after the external magnetising field is removed.'],['Coercivity','Coercivity is the magnitude of reverse magnetic field required to reduce residual magnetisation to zero.']],
+deriv:[['Relation between permeability and susceptibility','For a linear material B = μ₀(H+M). Since M = χH, B = μ₀(1+χ)H. Comparing with B = μH gives μᵣ = 1+χ.'],['Torque on a magnetic dipole','A dipole in a uniform field experiences equal and opposite forces forming a couple. Its torque magnitude is τ = mB sin θ and potential energy is U = −mB cos θ.']],
+examples:[['Susceptibility','A material has χ = 0.02. Find relative permeability.','μᵣ = 1+χ.','μᵣ = 1.02.','For a linear isotropic material.'],['Torque','A magnetic dipole of moment 0.5 A m² is at 30° to a 0.2 T field. Find torque.','τ = mB sin θ.','τ = 0.5 × 0.2 × 0.5 = 0.05 N m.','Use the angle between dipole moment and field.']],
+board:[['Why are diamagnetic substances weakly repelled?','The applied field induces magnetic moments opposite to the applied field, giving a small negative susceptibility.'],['Why is soft iron used in transformer cores?','It has high permeability and low coercivity, so it magnetises and demagnetises readily with small hysteresis loss.'],['What does the area of a hysteresis loop represent?','It represents the energy loss per unit volume per magnetisation cycle.']],
+mcq:[['For a diamagnetic material, susceptibility is:',['Small and negative','Small and positive','Very large positive','Exactly one'],0,'Diamagnetism produces an induced moment opposite to the applied field.'],['A narrow hysteresis loop indicates:',['Low energy loss','High energy loss','Zero permeability','No magnetisation'],0,'Loop area equals energy loss per cycle per unit volume.']]
+},
+{
+intro:`Electromagnetic induction is the production of emf when magnetic flux linked with a circuit changes. Lenz’s law gives the direction of induced current and expresses conservation of energy.`,
+concepts:[['Magnetic flux','Magnetic flux through a plane area is Φ = BA cos θ for a uniform field, where θ is measured from the area normal.'],['Faraday’s law','The magnitude of induced emf equals the rate of change of magnetic flux linkage. For N turns, ε = −N dΦ/dt.'],['Lenz’s law','The induced current flows in a direction that opposes the change in flux that produces it. The minus sign in Faraday’s law represents this opposition.'],['Inductance','Self-induction opposes change in current in the same coil. Mutual induction occurs when changing current in one coil induces emf in another.'],['Eddy currents','Changing magnetic flux in a bulk conductor induces circulating currents. They can be reduced by laminating transformer cores.']],
+defs:[['Electromagnetic induction','The phenomenon of production of induced emf in a circuit due to change in magnetic flux linked with it is called electromagnetic induction.'],['Magnetic flux','Magnetic flux is the measure of the magnetic field passing through a given surface, defined as the surface integral of B·dA.'],['Self-inductance','Self-inductance is the property of a coil by which a change in its own current induces an emf in it.'],['Mutual inductance','Mutual inductance is the property by which a change of current in one coil induces an emf in a nearby coil.']],
+deriv:[['Motional emf','A rod of length l moving with speed v perpendicular to a uniform magnetic field sweeps area at rate dA/dt = lv. Flux change rate is B lv, so induced emf ε = Blv.'],['Energy stored in an inductor','The induced emf magnitude is L dI/dt. Work supplied in time dt is dW = ε I dt = LI dI. Integrating from zero to I gives U = ½LI².'],['Faraday law for N turns','Flux linkage is NΦ. The induced emf is the negative time rate of change of flux linkage: ε = −d(NΦ)/dt = −N dΦ/dt for fixed N.']],
+examples:[['Motional emf','A 0.4 m rod moves at 5 m s⁻¹ perpendicular to a 0.2 T field. Find induced emf.','ε = Blv.','ε = 0.2 × 0.4 × 5 = 0.4 V.','All three directions must be mutually perpendicular.'],['Inductor energy','An inductor of 0.5 H carries 2 A. Find stored energy.','U = ½LI².','U = 0.5 × 0.5 × 2² = 1 J.','Current must be in amperes.']],
+board:[['State Lenz’s law.','The direction of induced current is such that the magnetic field produced by it opposes the change in magnetic flux responsible for its production.'],['Why is the core of a transformer laminated?','Lamination increases the resistance of paths for eddy currents and reduces eddy-current heating losses.'],['What is the SI unit of inductance?','Henry (H). One henry is the inductance for which an emf of one volt is induced when current changes at one ampere per second.']],
+mcq:[['The negative sign in Faraday’s law represents:',['Lenz’s law','Ohm’s law','Coulomb’s law','Gauss law'],0,'It indicates opposition to the change in flux.'],['If the number of turns is doubled while flux-change rate per turn stays same, induced emf:',['Doubles','Halves','Four times','Unchanged'],0,'ε is proportional to N.']]
+},
+{
+intro:`Alternating current changes magnitude and direction periodically. The chapter develops rms values, phase relationships, reactance, impedance, resonance and transformers.`,
+concepts:[['AC quantities','For sinusoidal current i = I₀ sin ωt, peak value is I₀ and rms value is I₀/√2. RMS value produces the same heating effect as an equivalent DC current.'],['Pure resistor','Current and voltage are in phase. Average power is V_rms I_rms.'],['Pure inductor and capacitor','In an ideal inductor, current lags voltage by 90°. In an ideal capacitor, current leads voltage by 90°. Their reactances depend on frequency in opposite ways.'],['Series LCR circuit','Impedance combines resistance and net reactance. Phase angle depends on X_L−X_C. At resonance X_L = X_C, impedance is minimum and current is maximum.'],['Transformer','A transformer works on mutual induction and changes AC voltage according to turns ratio. It requires changing flux and therefore does not operate on steady DC.']],
+defs:[['RMS value','The rms value of an alternating current is the value of steady direct current that produces the same heat in the same resistance in the same time.'],['Reactance','Reactance is the opposition offered by an inductor or capacitor to alternating current.'],['Impedance','Impedance is the total opposition offered by an AC circuit, combining resistance and reactance.'],['Resonance','In a series LCR circuit, resonance occurs when inductive reactance equals capacitive reactance.']],
+deriv:[['RMS value of sinusoidal current','I_rms = √[(1/T)∫₀ᵀ I₀² sin²ωt dt]. The average value of sin² over one cycle is 1/2, so I_rms = I₀/√2.'],['Series LCR impedance','Phasor addition gives V² = V_R² + (V_L−V_C)². Dividing by I² gives Z² = R² + (X_L−X_C)², hence Z = √[R²+(X_L−X_C)²].'],['Resonant frequency','At resonance X_L = X_C, so ωL = 1/(ωC). Thus ω₀² = 1/(LC), ω₀ = 1/√(LC), and f₀ = 1/(2π√LC).']],
+examples:[['RMS current','An AC current has peak value 10 A. Find rms current.','I_rms = I₀/√2.','I_rms = 10/1.414 ≈ 7.07 A.','Do not use peak value as the heating-equivalent current.'],['Resonance','L = 0.2 H and C = 50 μF. Find resonant frequency.','f₀ = 1/(2π√LC).','f₀ = 1/[2π√(0.2×50×10⁻⁶)] ≈ 50.3 Hz.','Convert microfarads to farads.']],
+board:[['Why is a choke coil preferred to a resistor for limiting AC?','A choke coil limits current through inductive reactance while consuming very little average power in an ideal inductor, unlike a resistor which dissipates power.'],['Why does a transformer not work on DC?','Steady DC produces constant magnetic flux after switching, so no continuous induced emf is produced in the secondary.'],['What is power factor?','Power factor is cos φ, the cosine of the phase angle between voltage and current in an AC circuit.']],
+mcq:[['At series resonance, impedance is:',['R','Zero','X_L+X_C','Infinite'],0,'At resonance X_L = X_C, so Z = R.'],['In a pure capacitor, current:',['Leads voltage by 90°','Lags by 90°','Is in phase','Is zero'],0,'Capacitor current leads the voltage.']]
+},
+{
+intro:`The dual nature of radiation and matter includes the particle nature of light and wave nature of material particles. Photoelectric effect and de Broglie waves are central evidence.`,
+concepts:[['Photon model','Electromagnetic radiation exchanges energy in packets called photons. Photon energy is hf and momentum is h/λ.'],['Photoelectric effect','Electrons are emitted from a metal when incident light frequency exceeds the threshold frequency. Maximum kinetic energy depends on frequency, not intensity.'],['Einstein equation','Photon energy is used to overcome work function; remaining energy becomes maximum kinetic energy of the emitted electron.'],['Matter waves','A moving particle has de Broglie wavelength λ = h/p. For an electron accelerated from rest through potential V, λ = h/√(2meV) in the non-relativistic limit.']],
+defs:[['Work function','The minimum energy required to just remove an electron from the surface of a metal is called its work function.'],['Threshold frequency','The minimum frequency of incident radiation required to produce photoelectric emission from a given metal is called threshold frequency.'],['Stopping potential','The minimum retarding potential required to stop the most energetic photoelectrons from reaching the collector is called stopping potential.'],['de Broglie wavelength','The wavelength associated with a moving material particle is called its de Broglie wavelength.']],
+deriv:[['Einstein photoelectric equation','One photon supplies energy hf. A minimum energy φ removes the electron; the remainder is maximum kinetic energy. Thus hf = φ + K_max. Since K_max = eV₀, eV₀ = hf−φ.'],['de Broglie wavelength of an accelerated electron','An electron accelerated through V gains kinetic energy eV = p²/(2m). Thus p = √(2meV), and λ = h/p = h/√(2meV).'],['Threshold frequency relation','At threshold, emitted electrons have zero maximum kinetic energy. Therefore hf₀ = φ and f₀ = φ/h.']],
+examples:[['Photon energy','Find energy of a photon of frequency 6×10¹⁴ Hz (h = 6.626×10⁻³⁴ J s).','E = hf.','E = 6.626×10⁻³⁴ × 6×10¹⁴ = 3.98×10⁻¹⁹ J.','Keep frequency in hertz.'],['Stopping potential','Maximum kinetic energy is 2 eV. Find stopping potential.','K_max = eV₀.','V₀ = 2 V.','When energy is expressed in eV, its numerical value equals stopping potential in volts.']],
+board:[['Why does photoelectric current increase with intensity?','At frequency above threshold, greater intensity means more incident photons per second, so more photoelectrons are emitted per second.'],['Why does increasing frequency increase stopping potential?','Photon energy hf increases with frequency, so maximum kinetic energy and stopping potential increase.'],['State de Broglie hypothesis.','Every moving material particle is associated with a wave whose wavelength is equal to Planck’s constant divided by the particle momentum.']],
+mcq:[['If light frequency is below threshold frequency, increasing intensity will:',['Not cause emission','Cause emission','Increase stopping potential','Increase electron speed'],0,'No photon has enough energy to overcome the work function.'],['For the same kinetic energy, a particle with greater mass has de Broglie wavelength:',['Smaller','Larger','Same','Infinite'],0,'At fixed K, p = √(2mK), so λ decreases as mass increases.']]
+},
+{
+intro:`Atomic structure explains discrete spectra through quantised energy levels. Nuclear physics studies nuclear composition, mass defect, binding energy and radioactive decay.`,
+concepts:[['Bohr model','Electrons in allowed stationary orbits do not radiate energy. Radiation is emitted or absorbed when an electron changes energy level.'],['Hydrogen spectrum','Spectral lines correspond to transitions between quantised energy levels. The photon energy equals the magnitude of the energy difference.'],['Nuclear binding','Mass of a bound nucleus is less than the sum of the masses of its separate nucleons. The mass defect corresponds to binding energy.'],['Radioactivity','Radioactive decay is spontaneous and random. The number of undecayed nuclei decreases exponentially with time.']],
+defs:[['Atomic number','The number of protons present in the nucleus of an atom is called its atomic number.'],['Mass number','The total number of protons and neutrons in a nucleus is called its mass number.'],['Mass defect','The difference between the sum of the masses of free constituent nucleons and the actual mass of the nucleus is called mass defect.'],['Half-life','The time required for the number of undecayed radioactive nuclei in a sample to become half its initial value is called half-life.']],
+deriv:[['Bohr energy levels','Using Coulomb attraction as centripetal force and angular momentum quantisation mvr = nh/(2π), the allowed radii and energies follow. For a hydrogen-like ion, E_n = −13.6 Z²/n² eV.'],['Radioactive decay law','The rate of decay is proportional to the number of undecayed nuclei: dN/dt = −λN. Integrating gives ln(N/N₀) = −λt, hence N = N₀e⁻λᵗ.'],['Half-life','At t = T₁/₂, N/N₀ = 1/2. From N = N₀e⁻λt, λT₁/₂ = ln2 = 0.693, so T₁/₂ = 0.693/λ.']],
+examples:[['Hydrogen energy','Find the energy of the n = 2 level of hydrogen.','E_n = −13.6/n² eV.','E₂ = −13.6/4 = −3.4 eV.','For hydrogen Z = 1.'],['Half-life','A sample has half-life 10 days. What fraction remains after 30 days?','Number of half-lives = 30/10 = 3.','Remaining fraction = (1/2)³ = 1/8.','Three half-lives have elapsed.']],
+board:[['Why is the nuclear density nearly constant?','Nuclear radius is proportional to A^(1/3), so nuclear volume is proportional to A. Nuclear mass is also approximately proportional to A; hence density is nearly constant.'],['What does binding energy per nucleon indicate?','It indicates the average energy required to remove a nucleon and is a measure of nuclear stability.'],['Why is radioactive decay called random?','It is impossible to predict which particular nucleus will decay or the exact instant of its decay, though the decay rate of a large sample is predictable statistically.']],
+mcq:[['After three half-lives, the undecayed fraction is:',['1/8','1/3','1/6','1/4'],0,'Each half-life halves the remaining number.'],['The energy of a bound electron in Bohr’s hydrogen atom is:',['Negative','Positive','Zero','Infinite'],0,'The zero of energy is chosen for a free electron at infinity.']]
+},
+{
+intro:`Semiconductors have conductivity between conductors and insulators. Their behaviour is controlled by charge carriers, doping and p-n junction devices.`,
+concepts:[['Intrinsic semiconductor','A pure semiconductor has equal electron and hole concentrations. Thermal energy creates electron-hole pairs.'],['Doping','Adding a small controlled impurity concentration increases conductivity. Pentavalent donors create n-type material; trivalent acceptors create p-type material.'],['p-n junction','Diffusion of majority carriers forms a depletion region and a built-in potential barrier. Forward bias reduces the barrier; reverse bias increases it.'],['Rectification','A diode conducts strongly in forward bias and weakly in reverse bias, allowing conversion of AC into pulsating DC. A filter reduces ripple.'],['Transistor and logic','A transistor can act as an amplifier or switch. Logic gates implement Boolean operations such as AND, OR and NOT.']],
+defs:[['Intrinsic semiconductor','A pure semiconductor without intentionally added impurity atoms is called an intrinsic semiconductor.'],['Extrinsic semiconductor','A semiconductor whose conductivity is increased by adding a controlled impurity is called an extrinsic semiconductor.'],['Depletion region','The region around a p-n junction depleted of mobile majority carriers and containing fixed ionised donor and acceptor ions is called the depletion region.'],['Rectification','The process of converting alternating current into unidirectional pulsating current is called rectification.']],
+deriv:[['Transistor current relation','Applying charge conservation at the transistor, emitter current divides into base and collector currents: I_E = I_B + I_C.'],['Relation between α and β','α = I_C/I_E and β = I_C/I_B. Since I_E = I_B + I_C, α = β/(1+β), hence β = α/(1−α).'],['Full-wave rectifier average output','For an ideal full-wave rectified sine wave, average output over one cycle is (1/π)∫₀π V_m sin θ dθ = 2V_m/π.']],
+examples:[['Transistor gain','A transistor has I_C = 4 mA and I_B = 40 μA. Find β.','β = I_C/I_B.','β = 4×10⁻³/(40×10⁻⁶) = 100.','Convert mA and μA to amperes or use consistent prefixes.'],['Rectifier output','An ideal full-wave rectifier has peak output 10 V. Find average DC output.','V_dc = 2V_m/π.','V_dc = 20/π ≈ 6.37 V.','This is the average value, not rms value.']],
+board:[['Why is a semiconductor crystal electrically neutral after doping?','Dopant atoms and mobile carriers together preserve overall charge neutrality; doping changes carrier concentration, not net charge of the bulk.'],['What is the function of the depletion layer?','It forms a potential barrier at the junction and controls the flow of majority carriers.'],['Why is a filter used after a rectifier?','The rectifier output is pulsating DC. A filter smooths variations and reduces ripple to provide a steadier output.']],
+mcq:[['In forward bias of a p-n junction, depletion width:',['Decreases','Increases','Remains fixed','Becomes infinite'],0,'Forward bias opposes the built-in barrier.'],['For a transistor, if α = 0.98, β is:',['49','0.98','1.02','98'],0,'β = α/(1−α) = 0.98/0.02 = 49.']]
+}
+];
+function esc(s){return String(s).replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function renderStudy(i){const d=STUDY[i];if(!d)return box('warn','Chapter content is being prepared.');
+ const cards=(arr,heading)=>`<h2 class="section-title">${heading}</h2>`+arr.map(x=>`<details class="box"><summary><b>${esc(x[0])}</b></summary><p>${esc(x[1])}</p></details>`).join('');
+ const examples=`<h2 class="section-title">Solved numericals — teacher method</h2>`+d.examples.map((x,j)=>`<details class="box ok" open><summary><b>${j+1}. ${esc(x[0])}: ${esc(x[1])}</b></summary><p><b>Main formula:</b> ${esc(x[2])}</p><p><b>Step-by-step substitution:</b> ${esc(x[3])}</p><p><b>Final answer:</b> <strong>${esc(x[3].split(';').slice(-1)[0])}</strong></p><p><b>Teacher's check:</b> ${esc(x[4])}</p></details>`).join('');
+ const board=`<h2 class="section-title">Maharashtra Board — answer-writing practice</h2>`+d.board.map(x=>`<details class="box"><summary><b>${esc(x[0])}</b></summary><p>${esc(x[1])}</p></details>`).join('');
+ const mcq=`<h2 class="section-title">MHT-CET / JEE concept check</h2>`+d.mcq.map((x,j)=>`<details class="box tip"><summary><b>${j+1}. ${esc(x[0])}</b></summary><ol type="A">${x[1].map((v,k)=>`<li>${esc(v)}</li>`).join('')}</ol><p><b>Correct option: ${'ABCD'[x[2]]}</b><br>${esc(x[3])}</p></details>`).join('');
+ return `<section class="study-pack"><div class="box law"><h2>Chapter overview</h2><p>${esc(d.intro)}</p></div>${cards(d.concepts,'Concepts explained from basics')}${cards(d.defs,'Board-ready definitions')}${cards(d.deriv,'Important derivations — stepwise logic')}${examples}${board}${mcq}<div class="box tip"><b>Revision sequence:</b> Read the concepts → write definitions without looking → reproduce derivations → solve numericals using Given / To find / Main formula / Substitution / Answer with unit → attempt the MCQs → revisit mistakes.</div></section>`;
+}
+
+
+function launchChapterQuiz(i){const d=STUDY[i],items=d.mcq;let at=0,score=0;const draw=()=>{if(at>=items.length){$('#app').innerHTML=`<div class="hero"><h1>Chapter ${i+1} practice complete</h1><h2>${score}/${items.length} correct</h2><p>Review the explanations in the chapter pack, then retry.</p><button onclick="chapter(${i})">Back to chapter</button></div>`;return}const q=items[at];$('#app').innerHTML=`<div class="hero"><h1>${C[i].n} · Practice</h1><p>Question ${at+1} of ${items.length}</p></div><div class="box"><h3>${esc(q[0])}</h3>${q[1].map((v,k)=>`<p><button class="quizopt" data-k="${k}" style="width:100%;text-align:left">${'ABCD'[k]}. ${esc(v)}</button></p>`).join('')}<div id="feedback"></div></div>`;document.querySelectorAll('.quizopt').forEach(b=>b.onclick=()=>{if($('#feedback').dataset.done)return;const ok=+b.dataset.k===q[2];if(ok)score++;$('#feedback').dataset.done='1';$('#feedback').innerHTML=box(ok?'ok':'warn',`${ok?'Correct!':'Not quite. Correct answer: '+ 'ABCD'[q[2]]+'.'} ${esc(q[3])}<p><button id="nextq">${at===items.length-1?'See result':'Next question'}</button></p>`);document.querySelectorAll('.quizopt').forEach(x=>x.disabled=true);$('#nextq').onclick=()=>{at++;draw()}})};draw();scrollTo(0,0)}
+$('#nav').innerHTML=[['Dashboard','home'],['Formulas','formulas'],['Double-slit lab','lab'],['Quiz','quiz']].map(a=>`<button onclick="${a[1]}()">${a[0]}</button>`).join('')+'<button id="th">Light / dark</button>';
+const R=document.documentElement;if(S.theme)R.dataset.theme=S.theme;
+$('#th').onclick=()=>{const dark=R.dataset.theme?R.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches;R.dataset.theme=S.theme=dark?'light':'dark';save()};
+home();
+const appRoot=document.getElementById("app");if(appRoot){typesetAll(appRoot);formulaObserver.observe(appRoot,{childList:true,subtree:true})}
+</script>
+<script>
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(err => console.warn('Offline setup unavailable:', err)); });
+}
+</script>
+</body></html>
